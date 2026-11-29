@@ -1,0 +1,125 @@
+* Part-I Q3: Block 3 - 4-Bit Carry Look-Ahead (CLA) Generator Verification
+.include TSMC_180nm.txt
+
+.param SUPPLY = 1.8
+.param LAMBDA = 0.09u
+.param L_MIN  = {2*LAMBDA}
+.global vdd gnd
+
+Vdd vdd gnd 'SUPPLY'
+
+* =====================================================================
+* Subcircuit: 4-Bit Carry Look-Ahead (CLA) Generator
+* Inputs: p0..p3, g0..g3, c0 | Outputs: c1, c2, c3, c4
+* =====================================================================
+.subckt CLA_GEN p0 p1 p2 p3 g0 g1 g2 g3 c0 c1 c2 c3 c4 vdd gnd
+
+* ---------------------------------------------------------------------
+* 1. Carry c1 = g0 + p0*c0 (AOI21 + 1x Inverter)
+* ---------------------------------------------------------------------
+Mp1_p0  u1_1   p0     vdd    vdd CMOSP W={20*LAMBDA} L={L_MIN}
+Mp1_c0  u1_1   c0     vdd    vdd CMOSP W={20*LAMBDA} L={L_MIN}
+Mp1_g0  c1_bar g0     u1_1   vdd CMOSP W={20*LAMBDA} L={L_MIN}
+
+Mn1_g0  c1_bar g0     gnd    gnd CMOSN W={5*LAMBDA}  L={L_MIN}
+Mn1_c0  c1_bar c0     d1_0   gnd CMOSN W={10*LAMBDA} L={L_MIN}
+Mn1_p0  d1_0   p0     gnd    gnd CMOSN W={10*LAMBDA} L={L_MIN}
+
+Mp1_inv c1     c1_bar vdd    vdd CMOSP W={10*LAMBDA} L={L_MIN}
+Mn1_inv c1     c1_bar gnd    gnd CMOSN W={5*LAMBDA}  L={L_MIN}
+
+* ---------------------------------------------------------------------
+* 2. Carry c2 = g1 + p1*(g0 + p0*c0) (Factored AOI + 1x Inverter)
+* ---------------------------------------------------------------------
+Mp2_p0  u2_1   p0     vdd    vdd CMOSP W={30*LAMBDA} L={L_MIN}
+Mp2_c0  u2_1   c0     vdd    vdd CMOSP W={30*LAMBDA} L={L_MIN}
+Mp2_g0  u2_2   g0     u2_1   vdd CMOSP W={30*LAMBDA} L={L_MIN}
+Mp2_p1  u2_2   p1     vdd    vdd CMOSP W={20*LAMBDA} L={L_MIN}
+Mp2_g1  c2_bar g1     u2_2   vdd CMOSP W={30*LAMBDA} L={L_MIN}
+
+Mn2_g1  c2_bar g1     gnd    gnd CMOSN W={5*LAMBDA}  L={L_MIN}
+Mn2_p1  c2_bar p1     d2_1   gnd CMOSN W={15*LAMBDA} L={L_MIN}
+Mn2_g0  d2_1   g0     gnd    gnd CMOSN W={10*LAMBDA} L={L_MIN}
+Mn2_c0  d2_1   c0     d2_0   gnd CMOSN W={15*LAMBDA} L={L_MIN}
+Mn2_p0  d2_0   p0     gnd    gnd CMOSN W={15*LAMBDA} L={L_MIN}
+
+Mp2_inv c2     c2_bar vdd    vdd CMOSP W={10*LAMBDA} L={L_MIN}
+Mn2_inv c2     c2_bar gnd    gnd CMOSN W={5*LAMBDA}  L={L_MIN}
+
+* ---------------------------------------------------------------------
+* 3. Carry c3 = g2 + p2*(g1 + p1*(g0 + p0*c0)) (Factored AOI + 1.6x Inv)
+* ---------------------------------------------------------------------
+Mp3_p0  u3_1   p0     vdd    vdd CMOSP W={40*LAMBDA} L={L_MIN}
+Mp3_c0  u3_1   c0     vdd    vdd CMOSP W={40*LAMBDA} L={L_MIN}
+Mp3_g0  u3_2   g0     u3_1   vdd CMOSP W={40*LAMBDA} L={L_MIN}
+Mp3_p1  u3_2   p1     vdd    vdd CMOSP W={30*LAMBDA} L={L_MIN}
+Mp3_g1  u3_3   g1     u3_2   vdd CMOSP W={40*LAMBDA} L={L_MIN}
+Mp3_p2  u3_3   p2     vdd    vdd CMOSP W={20*LAMBDA} L={L_MIN}
+Mp3_g2  c3_bar g2     u3_3   vdd CMOSP W={40*LAMBDA} L={L_MIN}
+
+Mn3_g2  c3_bar g2     gnd    gnd CMOSN W={5*LAMBDA}  L={L_MIN}
+Mn3_p2  c3_bar p2     d3_2   gnd CMOSN W={20*LAMBDA} L={L_MIN}
+Mn3_g1  d3_2   g1     gnd    gnd CMOSN W={10*LAMBDA} L={L_MIN}
+Mn3_p1  d3_2   p1     d3_1   gnd CMOSN W={20*LAMBDA} L={L_MIN}
+Mn3_g0  d3_1   g0     gnd    gnd CMOSN W={15*LAMBDA} L={L_MIN}
+Mn3_c0  d3_1   c0     d3_0   gnd CMOSN W={20*LAMBDA} L={L_MIN}
+Mn3_p0  d3_0   p0     gnd    gnd CMOSN W={20*LAMBDA} L={L_MIN}
+
+Mp3_inv c3     c3_bar vdd    vdd CMOSP W={16*LAMBDA} L={L_MIN}
+Mn3_inv c3     c3_bar gnd    gnd CMOSN W={8*LAMBDA}  L={L_MIN}
+
+* ---------------------------------------------------------------------
+* 4. Carry c4 = g3 + p3*(g2 + p2*(g1 + p1*(g0 + p0*c0))) (AOI + 1.6x Inv)
+* ---------------------------------------------------------------------
+Mp4_p0  u4_1   p0     vdd    vdd CMOSP W={50*LAMBDA} L={L_MIN}
+Mp4_c0  u4_1   c0     vdd    vdd CMOSP W={50*LAMBDA} L={L_MIN}
+Mp4_g0  u4_2   g0     u4_1   vdd CMOSP W={50*LAMBDA} L={L_MIN}
+Mp4_p1  u4_2   p1     vdd    vdd CMOSP W={40*LAMBDA} L={L_MIN}
+Mp4_g1  u4_3   g1     u4_2   vdd CMOSP W={50*LAMBDA} L={L_MIN}
+Mp4_p2  u4_3   p2     vdd    vdd CMOSP W={30*LAMBDA} L={L_MIN}
+Mp4_g2  u4_4   g2     u4_3   vdd CMOSP W={50*LAMBDA} L={L_MIN}
+Mp4_p3  u4_4   p3     vdd    vdd CMOSP W={20*LAMBDA} L={L_MIN}
+Mp4_g3  c4_bar g3     u4_4   vdd CMOSP W={50*LAMBDA} L={L_MIN}
+
+Mn4_g3  c4_bar g3     gnd    gnd CMOSN W={5*LAMBDA}  L={L_MIN}
+Mn4_p3  c4_bar p3     d4_3   gnd CMOSN W={25*LAMBDA} L={L_MIN}
+Mn4_g2  d4_3   g2     gnd    gnd CMOSN W={10*LAMBDA} L={L_MIN}
+Mn4_p2  d4_3   p2     d4_2   gnd CMOSN W={25*LAMBDA} L={L_MIN}
+Mn4_g1  d4_2   g1     gnd    gnd CMOSN W={15*LAMBDA} L={L_MIN}
+Mn4_p1  d4_2   p1     d4_1   gnd CMOSN W={25*LAMBDA} L={L_MIN}
+Mn4_g0  d4_1   g0     gnd    gnd CMOSN W={20*LAMBDA} L={L_MIN}
+Mn4_c0  d4_1   c0     d4_0   gnd CMOSN W={25*LAMBDA} L={L_MIN}
+Mn4_p0  d4_0   p0     gnd    gnd CMOSN W={25*LAMBDA} L={L_MIN}
+
+Mp4_inv c4     c4_bar vdd    vdd CMOSP W={16*LAMBDA} L={L_MIN}
+Mn4_inv c4     c4_bar gnd    gnd CMOSN W={8*LAMBDA}  L={L_MIN}
+.ends CLA_GEN
+
+* Instantiate CLA Generator
+XCLA p0 p1 p2 p3 g0 g1 g2 g3 c0 c1 c2 c3 c4 vdd gnd CLA_GEN
+
+* Test Vector Setup:
+* 0-4ns: P=1111, G=0000 while c0 pulses 0->1->0 (Tests full carry lookahead propagation)
+* 4-8ns: P=0000, c0=0 while g0, g1, g2, g3 assert sequentially (Tests individual carry generation)
+Vp0 p0 gnd PWL(0n 'SUPPLY' 4n 'SUPPLY' 4.05n 0 8n 0)
+Vp1 p1 gnd PWL(0n 'SUPPLY' 4n 'SUPPLY' 4.05n 0 8n 0)
+Vp2 p2 gnd PWL(0n 'SUPPLY' 4n 'SUPPLY' 4.05n 0 8n 0)
+Vp3 p3 gnd PWL(0n 'SUPPLY' 4n 'SUPPLY' 4.05n 0 8n 0)
+
+Vc0 c0 gnd PWL(0n 0 1n 0 1.05n 'SUPPLY' 3n 'SUPPLY' 3.05n 0 8n 0)
+
+Vg0 g0 gnd PWL(0n 0 4.5n 0 4.55n 'SUPPLY' 5.2n 'SUPPLY' 5.25n 0 8n 0)
+Vg1 g1 gnd PWL(0n 0 5.5n 0 5.55n 'SUPPLY' 6.2n 'SUPPLY' 6.25n 0 8n 0)
+Vg2 g2 gnd PWL(0n 0 6.5n 0 6.55n 'SUPPLY' 7.2n 'SUPPLY' 7.25n 0 8n 0)
+Vg3 g3 gnd PWL(0n 0 7.4n 0 7.45n 'SUPPLY' 7.9n 'SUPPLY' 7.95n 0 8n 0)
+
+.tran 5p 8n
+
+.control
+run
+set curplottitle="YourName-RollNo-Q3-Part1-CLA-Generator"
+set color0=white
+set color1=black
+plot v(c0) v(c1)+2.5 v(c2)+5.0 v(c3)+7.5 v(c4)+10.0 xlabel "Time (s)" ylabel "Voltage (V) [Stacked]"
+.endc
+.end

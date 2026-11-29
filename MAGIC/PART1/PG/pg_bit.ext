@@ -1,0 +1,45 @@
+timestamp 1794336269
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+node "a_16_10#" 8 0 16 10 ndif 80 36 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "gnd" 399 550.295 6 1 poc 198 114 640 328 0 0 0 0 0 0 0 0 0 0 1204 446 0 0 0 0 0 0 0 0 0 0
+node "P" 37 112.056 158 10 ndif 60 32 120 52 0 0 0 0 0 0 0 0 0 0 264 140 0 0 0 0 0 0 0 0 0 0
+node "G" 30 116.587 48 10 ndif 48 28 96 44 0 0 0 0 0 0 0 0 0 0 248 132 0 0 0 0 0 0 0 0 0 0
+node "a_16_56#" 284 388.214 16 56 pdif 60 32 80 36 0 0 0 0 0 0 148 146 0 0 344 180 0 0 0 0 0 0 0 0 0 0
+node "P_bar" 1937 4619.26 13 43 pm12c 170 118 340 168 0 0 0 0 0 0 878 874 0 0 1443 766 1615 686 0 0 0 0 0 0 0 0
+equiv "P_bar" "A_bar"
+equiv "P_bar" "B"
+equiv "P_bar" "A"
+node "vdd" 4148 7784.09 0 50 nw 640 328 396 192 7744 440 0 0 0 0 0 0 0 0 1528 608 0 0 0 0 0 0 0 0 0 0
+cap "G" "vdd" 149.614
+cap "a_16_56#" "P_bar" 324.182
+cap "P" "P_bar" 41.238
+cap "a_16_56#" "G" 54.984
+cap "G" "P_bar" 193.428
+cap "gnd" "a_16_56#" 74.2284
+cap "a_16_56#" "vdd" 433.274
+cap "gnd" "P_bar" 323.031
+cap "P" "gnd" 109.968
+cap "vdd" "P_bar" 885.821
+cap "P" "vdd" 208.606
+cap "gnd" "G" 96.222
+fet nfet 156 10 157 11 20 24 "Gnd!" "P_bar" 4 0 "gnd" 10 0 "P" 10 0
+fet nfet 130 10 131 11 10 14 "Gnd!" "P_bar" 4 0 "P_bar" 10 0
+fet nfet 104 10 105 11 10 14 "Gnd!" "P_bar" 4 0 "P_bar" 10 0
+fet nfet 74 10 75 11 10 14 "Gnd!" "P_bar" 4 0 "gnd" 5 0 "P_bar" 5 0
+fet nfet 46 10 47 11 16 20 "Gnd!" "a_16_56#" 4 0 "gnd" 8 0 "G" 8 0
+fet nfet 24 10 25 11 20 24 "Gnd!" "P_bar" 4 0 "a_16_10#" 10 0 "a_16_56#" 10 0
+fet nfet 14 10 15 11 20 24 "Gnd!" "P_bar" 4 0 "gnd" 10 0 "a_16_10#" 10 0
+fet pfet 156 56 157 57 40 44 "vdd" "P_bar" 4 0 "vdd" 20 0 "P" 20 0
+fet pfet 130 56 131 57 20 24 "vdd" "P_bar" 4 0 "P_bar" 20 0
+fet pfet 100 56 101 57 20 24 "vdd" "P_bar" 4 0 "P_bar" 20 0
+fet pfet 74 56 75 57 20 24 "vdd" "P_bar" 4 0 "vdd" 10 0 "P_bar" 10 0
+fet pfet 46 56 47 57 32 36 "vdd" "a_16_56#" 4 0 "vdd" 16 0 "G" 16 0
+fet pfet 24 56 25 57 20 24 "vdd" "P_bar" 4 0 "a_16_56#" 10 0 "vdd" 10 0
+fet pfet 14 56 15 57 20 24 "vdd" "P_bar" 4 0 "vdd" 10 0 "a_16_56#" 10 0
+subcap "gnd" -287.371
+subcap "G" -2.5272
+subcap "P_bar" -3169.6

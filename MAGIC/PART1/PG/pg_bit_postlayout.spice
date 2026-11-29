@@ -1,0 +1,59 @@
+* NGSPICE file created from pg_bit.ext - technology: scmos
+
+.global Vdd Gnd 
+
+
+* Top level circuit pg_bit
+
+M1000 G a_16_56# vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=3.2076p ps=17.28u
+M1001 P B vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1002 vdd B a_16_56# vdd CMOSP w=0.9u l=0.18u
++  ad=0p pd=0u as=0.648p ps=3.24u
+$ ** SOURCE/DRAIN TIED
+M1003 B B B vdd CMOSP w=0.9u l=0.18u
++  ad=2.754p pd=15.12u as=0p ps=0u
+M1004 B B gnd Gnd CMOSN w=0.45u l=0.18u
++  ad=1.377p pd=10.62u as=1.6038p ps=10.26u
+M1005 a_16_56# B vdd vdd CMOSP w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1006 G a_16_56# gnd Gnd CMOSN w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0p ps=0u
+$ ** SOURCE/DRAIN TIED
+M1007 B B B Gnd CMOSN w=0.45u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1008 P B gnd Gnd CMOSN w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0p ps=0u
+$ ** SOURCE/DRAIN TIED
+M1009 B B B vdd CMOSP w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1010 a_16_56# B a_16_10# Gnd CMOSN w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0.648p ps=3.24u
+M1011 a_16_10# B gnd Gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1012 B B vdd vdd CMOSP w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+$ ** SOURCE/DRAIN TIED
+M1013 B B B Gnd CMOSN w=0.45u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+C0 B gnd 0.32fF
+C1 G gnd 0.10fF
+C2 B P 0.04fF
+C3 vdd B 0.89fF
+C4 vdd G 0.15fF
+C5 a_16_56# gnd 0.07fF
+C6 vdd a_16_56# 0.43fF
+C7 P gnd 0.11fF
+C8 B G 0.19fF
+C9 vdd P 0.21fF
+C10 B a_16_56# 0.32fF
+C11 a_16_56# G 0.05fF
+C12 gnd Gnd 0.26fF
+C13 P Gnd 0.11fF
+C14 G Gnd 0.11fF
+C15 a_16_56# Gnd 0.39fF
+C16 B Gnd 1.45fF
+C17 vdd Gnd 7.78fF
+.end
+

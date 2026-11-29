@@ -1,0 +1,57 @@
+* Part-I Q3: Block 4 - Sum Block (S_i = p_i ^ c_i) with 20L/10L Load Inverter
+.include TSMC_180nm.txt
+
+.param SUPPLY = 1.8
+.param LAMBDA = 0.09u
+.param L_MIN  = {2*LAMBDA}
+.global vdd gnd
+
+Vdd vdd gnd 'SUPPLY'
+
+* =====================================================================
+* Subcircuit: 1-Bit Sum Cell (8T TG-XOR oriented for fast c_i arrival)
+* =====================================================================
+.subckt SUM_CELL p p_bar c s vdd gnd
+* Carry Inverter generating c_bar (1.6x Unit: Wp=16L, Wn=8L)
+Mp_cinv c_bar c     vdd vdd CMOSP W={16*LAMBDA} L={L_MIN}
+Mn_cinv c_bar c     gnd gnd CMOSN W={8*LAMBDA}  L={L_MIN}
+
+* Upper TG: Passes c to s when p=0 (1.2x Unit: Wp=12L, Wn=6L)
+Mp_tg1  s     p     c     vdd CMOSP W={12*LAMBDA} L={L_MIN}
+Mn_tg1  s     p_bar c     gnd CMOSN W={6*LAMBDA}  L={L_MIN}
+
+* Lower TG: Passes c_bar to s when p=1 (1.2x Unit: Wp=12L, Wn=6L)
+Mp_tg2  s     p_bar c_bar vdd CMOSP W={12*LAMBDA} L={L_MIN}
+Mn_tg2  s     p     c_bar gnd CMOSN W={6*LAMBDA}  L={L_MIN}
+.ends SUM_CELL
+
+* =====================================================================
+* Subcircuit: Specified Load Inverter (Wp/Wn = 20L/10L)
+* =====================================================================
+.subckt LOAD_INV in out vdd gnd
+Mp out in vdd vdd CMOSP W={20*LAMBDA} L={L_MIN}
+Mn out in gnd gnd CMOSN W={10*LAMBDA} L={L_MIN}
+.ends LOAD_INV
+
+* Helper Inverter to generate p0_bar for standalone Sum Block test
+Mp_pinv p0_bar p0 vdd vdd CMOSP W={10*LAMBDA} L={L_MIN}
+Mn_pinv p0_bar p0 gnd gnd CMOSN W={5*LAMBDA}  L={L_MIN}
+
+* Instantiate Sum Cell and 20L/10L Load Inverter
+XSUM0  p0 p0_bar c0 s0      vdd gnd SUM_CELL
+XLOAD0 s0 s0_bar            vdd gnd LOAD_INV
+
+* Exhaustive Stimuli: (p0, c0) = (0,0) -> (0,1) -> (1,0) -> (1,1)
+Vp0 p0 gnd PULSE(0 'SUPPLY' 4n 50p 50p 3.95n 8n)
+Vc0 c0 gnd PULSE(0 'SUPPLY' 2n 50p 50p 1.95n 4n)
+
+.tran 5p 8n
+
+.control
+run
+set curplottitle="YourName-RollNo-Q3-Part1-Sum-Block"
+set color0=white
+set color1=black
+plot v(c0) v(p0)+2.5 v(s0)+5.0 v(s0_bar)+7.5 xlabel "Time (s)" ylabel "Voltage (V) [Stacked]"
+.endc
+.end

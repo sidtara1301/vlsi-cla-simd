@@ -1,0 +1,248 @@
+* Part-I Q6: Complete Integrated 4-Bit Registered CLA Adder (Figure 1(i))
+.include TSMC_180nm.txt
+
+.param SUPPLY   = 1.8
+.param HALF_VDD = 0.9
+.param LAMBDA   = 0.09u
+.param L_MIN    = {2*LAMBDA}
+.global vdd gnd
+
+Vdd vdd gnd 'SUPPLY'
+
+* =====================================================================
+* 1. Subcircuit: 11T Positive-Edge TSPC D Flip-Flop
+* =====================================================================
+.subckt TSPC_DFF d clk q vdd gnd
+Mp1 n1  d   vdd vdd CMOSP W={20*LAMBDA} L={L_MIN}
++ AS={5*20*LAMBDA*LAMBDA} PS={10*LAMBDA+40*LAMBDA} AD={5*20*LAMBDA*LAMBDA} PD={10*LAMBDA+40*LAMBDA}
+Mp2 x   clk n1  vdd CMOSP W={20*LAMBDA} L={L_MIN}
++ AS={5*20*LAMBDA*LAMBDA} PS={10*LAMBDA+40*LAMBDA} AD={5*20*LAMBDA*LAMBDA} PD={10*LAMBDA+40*LAMBDA}
+Mn1 x   d   gnd gnd CMOSN W={5*LAMBDA}  L={L_MIN}
++ AS={5*5*LAMBDA*LAMBDA}  PS={10*LAMBDA+10*LAMBDA} AD={5*5*LAMBDA*LAMBDA}  PD={10*LAMBDA+10*LAMBDA}
+
+Mp3 y   clk vdd vdd CMOSP W={8*LAMBDA}  L={L_MIN}
++ AS={5*8*LAMBDA*LAMBDA}  PS={10*LAMBDA+16*LAMBDA} AD={5*8*LAMBDA*LAMBDA}  PD={10*LAMBDA+16*LAMBDA}
+Mn2 y   x   n2  gnd CMOSN W={12*LAMBDA} L={L_MIN}
++ AS={5*12*LAMBDA*LAMBDA} PS={10*LAMBDA+24*LAMBDA} AD={5*12*LAMBDA*LAMBDA} PD={10*LAMBDA+24*LAMBDA}
+Mn3 n2  clk gnd gnd CMOSN W={12*LAMBDA} L={L_MIN}
++ AS={5*12*LAMBDA*LAMBDA} PS={10*LAMBDA+24*LAMBDA} AD={5*12*LAMBDA*LAMBDA} PD={10*LAMBDA+24*LAMBDA}
+
+Mp4 qb  y   vdd vdd CMOSP W={10*LAMBDA} L={L_MIN}
++ AS={5*10*LAMBDA*LAMBDA} PS={10*LAMBDA+20*LAMBDA} AD={5*10*LAMBDA*LAMBDA} PD={10*LAMBDA+20*LAMBDA}
+Mn4 qb  clk n3  gnd CMOSN W={10*LAMBDA} L={L_MIN}
++ AS={5*10*LAMBDA*LAMBDA} PS={10*LAMBDA+20*LAMBDA} AD={5*10*LAMBDA*LAMBDA} PD={10*LAMBDA+20*LAMBDA}
+Mn5 n3  y   gnd gnd CMOSN W={10*LAMBDA} L={L_MIN}
++ AS={5*10*LAMBDA*LAMBDA} PS={10*LAMBDA+20*LAMBDA} AD={5*10*LAMBDA*LAMBDA} PD={10*LAMBDA+20*LAMBDA}
+
+Mp5 q   qb  vdd vdd CMOSP W={14*LAMBDA} L={L_MIN}
++ AS={5*14*LAMBDA*LAMBDA} PS={10*LAMBDA+28*LAMBDA} AD={5*14*LAMBDA*LAMBDA} PD={10*LAMBDA+28*LAMBDA}
+Mn6 q   qb  gnd gnd CMOSN W={7*LAMBDA}  L={L_MIN}
++ AS={5*7*LAMBDA*LAMBDA}  PS={10*LAMBDA+14*LAMBDA} AD={5*7*LAMBDA*LAMBDA}  PD={10*LAMBDA+14*LAMBDA}
+.ends TSPC_DFF
+
+* =====================================================================
+* 2. Subcircuit: 1-Bit Propagate & Generate (P/G) Cell
+* =====================================================================
+.subckt PG_CELL a b p p_bar g vdd gnd
+Mpa_inv a_bar a vdd vdd CMOSP W={10*LAMBDA} L={L_MIN}
+Mna_inv a_bar a gnd gnd CMOSN W={5*LAMBDA}  L={L_MIN}
+Mpb_inv b_bar b vdd vdd CMOSP W={10*LAMBDA} L={L_MIN}
+Mnb_inv b_bar b gnd gnd CMOSN W={5*LAMBDA}  L={L_MIN}
+
+Mp_tg1 p_bar a_bar b     vdd CMOSP W={10*LAMBDA} L={L_MIN}
+Mn_tg1 p_bar a     b     gnd CMOSN W={5*LAMBDA}  L={L_MIN}
+Mp_tg2 p_bar a     b_bar vdd CMOSP W={10*LAMBDA} L={L_MIN}
+Mn_tg2 p_bar a_bar b_bar gnd CMOSN W={5*LAMBDA}  L={L_MIN}
+
+Mp_pbuf p p_bar vdd vdd CMOSP W={20*LAMBDA} L={L_MIN}
+Mn_pbuf p p_bar gnd gnd CMOSN W={10*LAMBDA} L={L_MIN}
+
+Mp_nand1 g_bar a   vdd   vdd CMOSP W={10*LAMBDA} L={L_MIN}
+Mp_nand2 g_bar b   vdd   vdd CMOSP W={10*LAMBDA} L={L_MIN}
+Mn_nand1 g_bar a   n_and gnd CMOSN W={10*LAMBDA} L={L_MIN}
+Mn_nand2 n_and b   gnd   gnd CMOSN W={10*LAMBDA} L={L_MIN}
+
+Mp_gbuf g g_bar vdd vdd CMOSP W={16*LAMBDA} L={L_MIN}
+Mn_gbuf g g_bar gnd gnd CMOSN W={8*LAMBDA}  L={L_MIN}
+.ends PG_CELL
+
+* =====================================================================
+* 3. Subcircuit: 4-Bit Carry Look-Ahead (CLA) Generator
+* =====================================================================
+.subckt CLA_GEN p0 p1 p2 p3 g0 g1 g2 g3 c0 c1 c2 c3 c4 vdd gnd
+* Carry c1
+Mp1_p0  u1_1   p0     vdd    vdd CMOSP W={20*LAMBDA} L={L_MIN}
+Mp1_c0  u1_1   c0     vdd    vdd CMOSP W={20*LAMBDA} L={L_MIN}
+Mp1_g0  c1_bar g0     u1_1   vdd CMOSP W={20*LAMBDA} L={L_MIN}
+Mn1_g0  c1_bar g0     gnd    gnd CMOSN W={5*LAMBDA}  L={L_MIN}
+Mn1_c0  c1_bar c0     d1_0   gnd CMOSN W={10*LAMBDA} L={L_MIN}
+Mn1_p0  d1_0   p0     gnd    gnd CMOSN W={10*LAMBDA} L={L_MIN}
+Mp1_inv c1     c1_bar vdd    vdd CMOSP W={10*LAMBDA} L={L_MIN}
+Mn1_inv c1     c1_bar gnd    gnd CMOSN W={5*LAMBDA}  L={L_MIN}
+
+* Carry c2
+Mp2_p0  u2_1   p0     vdd    vdd CMOSP W={30*LAMBDA} L={L_MIN}
+Mp2_c0  u2_1   c0     vdd    vdd CMOSP W={30*LAMBDA} L={L_MIN}
+Mp2_g0  u2_2   g0     u2_1   vdd CMOSP W={30*LAMBDA} L={L_MIN}
+Mp2_p1  u2_2   p1     vdd    vdd CMOSP W={20*LAMBDA} L={L_MIN}
+Mp2_g1  c2_bar g1     u2_2   vdd CMOSP W={30*LAMBDA} L={L_MIN}
+Mn2_g1  c2_bar g1     gnd    gnd CMOSN W={5*LAMBDA}  L={L_MIN}
+Mn2_p1  c2_bar p1     d2_1   gnd CMOSN W={15*LAMBDA} L={L_MIN}
+Mn2_g0  d2_1   g0     gnd    gnd CMOSN W={10*LAMBDA} L={L_MIN}
+Mn2_c0  d2_1   c0     d2_0   gnd CMOSN W={15*LAMBDA} L={L_MIN}
+Mn2_p0  d2_0   p0     gnd    gnd CMOSN W={15*LAMBDA} L={L_MIN}
+Mp2_inv c2     c2_bar vdd    vdd CMOSP W={10*LAMBDA} L={L_MIN}
+Mn2_inv c2     c2_bar gnd    gnd CMOSN W={5*LAMBDA}  L={L_MIN}
+
+* Carry c3
+Mp3_p0  u3_1   p0     vdd    vdd CMOSP W={40*LAMBDA} L={L_MIN}
+Mp3_c0  u3_1   c0     vdd    vdd CMOSP W={40*LAMBDA} L={L_MIN}
+Mp3_g0  u3_2   g0     u3_1   vdd CMOSP W={40*LAMBDA} L={L_MIN}
+Mp3_p1  u3_2   p1     vdd    vdd CMOSP W={30*LAMBDA} L={L_MIN}
+Mp3_g1  u3_3   g1     u3_2   vdd CMOSP W={40*LAMBDA} L={L_MIN}
+Mp3_p2  u3_3   p2     vdd    vdd CMOSP W={20*LAMBDA} L={L_MIN}
+Mp3_g2  c3_bar g2     u3_3   vdd CMOSP W={40*LAMBDA} L={L_MIN}
+Mn3_g2  c3_bar g2     gnd    gnd CMOSN W={5*LAMBDA}  L={L_MIN}
+Mn3_p2  c3_bar p2     d3_2   gnd CMOSN W={20*LAMBDA} L={L_MIN}
+Mn3_g1  d3_2   g1     gnd    gnd CMOSN W={10*LAMBDA} L={L_MIN}
+Mn3_p1  d3_2   p1     d3_1   gnd CMOSN W={20*LAMBDA} L={L_MIN}
+Mn3_g0  d3_1   g0     gnd    gnd CMOSN W={15*LAMBDA} L={L_MIN}
+Mn3_c0  d3_1   c0     d3_0   gnd CMOSN W={20*LAMBDA} L={L_MIN}
+Mn3_p0  d3_0   p0     gnd    gnd CMOSN W={20*LAMBDA} L={L_MIN}
+Mp3_inv c3     c3_bar vdd    vdd CMOSP W={16*LAMBDA} L={L_MIN}
+Mn3_inv c3     c3_bar gnd    gnd CMOSN W={8*LAMBDA}  L={L_MIN}
+
+* Carry c4 (cout)
+Mp4_p0  u4_1   p0     vdd    vdd CMOSP W={50*LAMBDA} L={L_MIN}
+Mp4_c0  u4_1   c0     vdd    vdd CMOSP W={50*LAMBDA} L={L_MIN}
+Mp4_g0  u4_2   g0     u4_1   vdd CMOSP W={50*LAMBDA} L={L_MIN}
+Mp4_p1  u4_2   p1     vdd    vdd CMOSP W={40*LAMBDA} L={L_MIN}
+Mp4_g1  u4_3   g1     u4_2   vdd CMOSP W={50*LAMBDA} L={L_MIN}
+Mp4_p2  u4_3   p2     vdd    vdd CMOSP W={30*LAMBDA} L={L_MIN}
+Mp4_g2  u4_4   g2     u4_3   vdd CMOSP W={50*LAMBDA} L={L_MIN}
+Mp4_p3  u4_4   p3     vdd    vdd CMOSP W={20*LAMBDA} L={L_MIN}
+Mp4_g3  c4_bar g3     u4_4   vdd CMOSP W={50*LAMBDA} L={L_MIN}
+Mn4_g3  c4_bar g3     gnd    gnd CMOSN W={5*LAMBDA}  L={L_MIN}
+Mn4_p3  c4_bar p3     d4_3   gnd CMOSN W={25*LAMBDA} L={L_MIN}
+Mn4_g2  d4_3   g2     gnd    gnd CMOSN W={10*LAMBDA} L={L_MIN}
+Mn4_p2  d4_3   p2     d4_2   gnd CMOSN W={25*LAMBDA} L={L_MIN}
+Mn4_g1  d4_2   g1     gnd    gnd CMOSN W={15*LAMBDA} L={L_MIN}
+Mn4_p1  d4_2   p1     d4_1   gnd CMOSN W={25*LAMBDA} L={L_MIN}
+Mn4_g0  d4_1   g0     gnd    gnd CMOSN W={20*LAMBDA} L={L_MIN}
+Mn4_c0  d4_1   c0     d4_0   gnd CMOSN W={25*LAMBDA} L={L_MIN}
+Mn4_p0  d4_0   p0     gnd    gnd CMOSN W={25*LAMBDA} L={L_MIN}
+Mp4_inv c4     c4_bar vdd    vdd CMOSP W={16*LAMBDA} L={L_MIN}
+Mn4_inv c4     c4_bar gnd    gnd CMOSN W={8*LAMBDA}  L={L_MIN}
+.ends CLA_GEN
+
+* =====================================================================
+* 4. Subcircuit: 1-Bit Sum Cell (8T TG-XOR)
+* =====================================================================
+.subckt SUM_CELL p p_bar c s vdd gnd
+Mp_cinv c_bar c     vdd vdd CMOSP W={16*LAMBDA} L={L_MIN}
+Mn_cinv c_bar c     gnd gnd CMOSN W={8*LAMBDA}  L={L_MIN}
+Mp_tg1  s     p     c     vdd CMOSP W={12*LAMBDA} L={L_MIN}
+Mn_tg1  s     p_bar c     gnd CMOSN W={6*LAMBDA}  L={L_MIN}
+Mp_tg2  s     p_bar c_bar vdd CMOSP W={12*LAMBDA} L={L_MIN}
+Mn_tg2  s     p     c_bar gnd CMOSN W={6*LAMBDA}  L={L_MIN}
+.ends SUM_CELL
+
+* =====================================================================
+* 5. Subcircuit: 4-Bit CLA Adder Core (Encapsulates P/G, CLA, and Sum)
+* =====================================================================
+.subckt CLA_ADDER_4BIT a0 a1 a2 a3 b0 b1 b2 b3 c0 s0 s1 s2 s3 c4 vdd gnd
+XPG0 a0 b0 p0 p0_bar g0 vdd gnd PG_CELL
+XPG1 a1 b1 p1 p1_bar g1 vdd gnd PG_CELL
+XPG2 a2 b2 p2 p2_bar g2 vdd gnd PG_CELL
+XPG3 a3 b3 p3 p3_bar g3 vdd gnd PG_CELL
+
+XCLA p0 p1 p2 p3 g0 g1 g2 g3 c0 c1 c2 c3 c4 vdd gnd CLA_GEN
+
+XSUM0 p0 p0_bar c0 s0 vdd gnd SUM_CELL
+XSUM1 p1 p1_bar c1 s1 vdd gnd SUM_CELL
+XSUM2 p2 p2_bar c2 s2 vdd gnd SUM_CELL
+XSUM3 p3 p3_bar c3 s3 vdd gnd SUM_CELL
+.ends CLA_ADDER_4BIT
+
+* =====================================================================
+* 6. Subcircuit: Standard Output Load Inverter (Wp/Wn = 20L/10L)
+* =====================================================================
+.subckt LOAD_INV in out vdd gnd
+Mp out in vdd vdd CMOSP W={20*LAMBDA} L={L_MIN}
+Mn out in gnd gnd CMOSN W={10*LAMBDA} L={L_MIN}
+.ends LOAD_INV
+
+* =====================================================================
+* TOP-LEVEL SYSTEM INTEGRATION (Figure 1(i))
+* =====================================================================
+* Input D Flip-Flop Bank (a[3:0] and b[3:0])
+XDFF_A0 a0 clk a0_reg vdd gnd TSPC_DFF
+XDFF_A1 a1 clk a1_reg vdd gnd TSPC_DFF
+XDFF_A2 a2 clk a2_reg vdd gnd TSPC_DFF
+XDFF_A3 a3 clk a3_reg vdd gnd TSPC_DFF
+
+XDFF_B0 b0 clk b0_reg vdd gnd TSPC_DFF
+XDFF_B1 b1 clk b1_reg vdd gnd TSPC_DFF
+XDFF_B2 b2 clk b2_reg vdd gnd TSPC_DFF
+XDFF_B3 b3 clk b3_reg vdd gnd TSPC_DFF
+
+* 4-Bit Carry Look-Ahead Adder Combinational Core
+XADDER a0_reg a1_reg a2_reg a3_reg b0_reg b1_reg b2_reg b3_reg c0
++      s0_comb s1_comb s2_comb s3_comb c4_comb vdd gnd CLA_ADDER_4BIT
+
+* Output D Flip-Flop Bank (sum[3:0] and cout)
+XDFF_S0   s0_comb clk sum0 vdd gnd TSPC_DFF
+XDFF_S1   s1_comb clk sum1 vdd gnd TSPC_DFF
+XDFF_S2   s2_comb clk sum2 vdd gnd TSPC_DFF
+XDFF_S3   s3_comb clk sum3 vdd gnd TSPC_DFF
+XDFF_COUT c4_comb clk cout vdd gnd TSPC_DFF
+
+* Specified 20L/10L Load Inverters on Each Output Sum Bit
+XLOAD_S0 sum0 sum0_bar vdd gnd LOAD_INV
+XLOAD_S1 sum1 sum1_bar vdd gnd LOAD_INV
+XLOAD_S2 sum2 sum2_bar vdd gnd LOAD_INV
+XLOAD_S3 sum3 sum3_bar vdd gnd LOAD_INV
+XLOAD_C4 cout cout_bar vdd gnd LOAD_INV
+
+* =====================================================================
+* PIPELINED TEST VECTORS (Clock Period T_clk = 2.0 ns, f_clk = 500 MHz)
+* Rising CLK edges at: 1ns, 3ns, 5ns, 7ns, 9ns
+* Vec 1 (Captured @ 1ns, Out @ 3ns): A=0101(5),  B=0011(3), C0=0 -> Sum=1000(8),  Cout=0
+* Vec 2 (Captured @ 3ns, Out @ 5ns): A=1111(15), B=0000(0), C0=0 -> Sum=1111(15), Cout=0
+* Vec 3 (Captured @ 5ns, Out @ 7ns): A=1111(15), B=0001(1), C0=0 -> Sum=0000(0),  Cout=1 (Full Carry Prop)
+* Vec 4 (Captured @ 7ns, Out @ 9ns): A=1010(10), B=0101(5), C0=1 -> Sum=0000(0),  Cout=1
+* =====================================================================
+Vclk clk gnd PULSE(0 'SUPPLY' 1n 50p 50p 0.95n 2n)
+
+Va0 a0 gnd PWL(0n 'SUPPLY' 6.2n 'SUPPLY' 6.25n 0        10n 0)
+Va1 a1 gnd PWL(0n 0        2.2n 0        2.25n 'SUPPLY' 10n 'SUPPLY')
+Va2 a2 gnd PWL(0n 'SUPPLY' 6.2n 'SUPPLY' 6.25n 0        10n 0)
+Va3 a3 gnd PWL(0n 0        2.2n 0        2.25n 'SUPPLY' 10n 'SUPPLY')
+
+Vb0 b0 gnd PWL(0n 'SUPPLY' 2.2n 'SUPPLY' 2.25n 0        4.2n 0 4.25n 'SUPPLY' 10n 'SUPPLY')
+Vb1 b1 gnd PWL(0n 'SUPPLY' 2.2n 'SUPPLY' 2.25n 0        10n 0)
+Vb2 b2 gnd PWL(0n 0        6.2n 0        6.25n 'SUPPLY' 10n 'SUPPLY')
+Vb3 b3 gnd PWL(0n 0                                     10n 0)
+
+Vc0 c0 gnd PWL(0n 0        6.95n 0       7.00n 'SUPPLY' 10n 'SUPPLY')
+
+.tran 2p 10n
+
+* Measure combinational critical path inside the registered circuit at the 5ns CLK edge
+* (When b0_reg rises 0->1 with A=1111, triggering carry ripple across s3_comb and c4_comb)
+* Add TD=5n to ignore all glitches before the 5ns evaluation window
+.meas tran t_clk_to_b0   TRIG v(clk)    VAL='HALF_VDD' RISE=3 TARG v(b0_reg)  VAL='HALF_VDD' RISE=1
+.meas tran t_comb_s3     TRIG v(b0_reg) VAL='HALF_VDD' RISE=1 TARG v(s3_comb) VAL='HALF_VDD' FALL=1 TD=5n
+.meas tran t_comb_c4     TRIG v(b0_reg) VAL='HALF_VDD' RISE=1 TARG v(c4_comb) VAL='HALF_VDD' RISE=1 TD=5n
+.meas tran t_total_cycle PARAM='t_clk_to_b0 + max(t_comb_s3, t_comb_c4)'
+
+.control
+destroy all
+run
+set curplottitle="YourName-RollNo-Q6-Part1-Full-CLA-Adder"
+set color0=white
+set color1=black
+* Plot Clock, Registered Inputs, Internal Combinational Sum S3, and Registered Outputs Sum[3:0] + Cout
+plot v(clk) v(b0_reg)+2.5 v(s3_comb)+5.0 v(sum0)+7.5 v(sum1)+10.0 v(sum2)+12.5 v(sum3)+15.0 v(cout)+17.5 xlabel "Time (s)" ylabel "Voltage (V) [Stacked]"
+.endc
+.end

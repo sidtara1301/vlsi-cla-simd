@@ -1,0 +1,72 @@
+* Part-I Q4(c): Automated Hold Time (t_hold) Sweep Testbench
+.include TSMC_180nm.txt
+
+.param SUPPLY   = 1.8
+.param HALF_VDD = 0.9
+.param LAMBDA   = 0.09u
+.param L_MIN    = {2*LAMBDA}
+.param TH_HOLD1 = 2.20n
+.param TH_HOLD0 = 4.20n
+.global vdd gnd
+
+Vdd vdd gnd 'SUPPLY'
+
+.subckt TSPC_DFF d clk q vdd gnd
+Mp1 n1  d   vdd vdd CMOSP W={20*LAMBDA} L={L_MIN}
+Mp2 x   clk n1  vdd CMOSP W={20*LAMBDA} L={L_MIN}
+Mn1 x   d   gnd gnd CMOSN W={5*LAMBDA}  L={L_MIN}
+Mp3 y   clk vdd vdd CMOSP W={8*LAMBDA}  L={L_MIN}
+Mn2 y   x   n2  gnd CMOSN W={12*LAMBDA} L={L_MIN}
+Mn3 n2  clk gnd gnd CMOSN W={12*LAMBDA} L={L_MIN}
+Mp4 qb  y   vdd vdd CMOSP W={10*LAMBDA} L={L_MIN}
+Mn4 qb  clk n3  gnd CMOSN W={10*LAMBDA} L={L_MIN}
+Mn5 n3  y   gnd gnd CMOSN W={10*LAMBDA} L={L_MIN}
+Mp5 q   qb  vdd vdd CMOSP W={14*LAMBDA} L={L_MIN}
+Mn6 q   qb  gnd gnd CMOSN W={7*LAMBDA}  L={L_MIN}
+.ends TSPC_DFF
+
+.subckt LOAD_INV in out vdd gnd
+Mp out in vdd vdd CMOSP W={20*LAMBDA} L={L_MIN}
+Mn out in gnd gnd CMOSN W={10*LAMBDA} L={L_MIN}
+.ends LOAD_INV
+
+XDFF  d clk q      vdd gnd TSPC_DFF
+XLOAD q q_bar_load vdd gnd LOAD_INV
+
+* Clock: Rising edge 2 at 2.025ns (50% VDD), Rising edge 3 at 4.025ns (50% VDD)
+Vclk clk gnd PULSE(0 'SUPPLY' 0n 50p 50p 0.95n 2n)
+
+* Data:
+* 1) Rises early at 0.8ns to '1', then drops to '0' at TH_HOLD1 near the 2ns CLK edge (Tests Hold '1')
+* 2) Stays at '0' before 4ns CLK edge, then rises to '1' at TH_HOLD0 near the 4ns CLK edge (Tests Hold '0')
+Vd d gnd PWL(0n 0  0.8n 0  0.85n 'SUPPLY'  'TH_HOLD1' 'SUPPLY'  'TH_HOLD1+50p' 0  'TH_HOLD0' 0  'TH_HOLD0+50p' 'SUPPLY'  6n 'SUPPLY')
+
+.tran 1p 5n
+
+* Measure Hold Time (TRIG = CLK rising 50%, TARG = D changing 50%) and resulting Tcq
+.meas tran thold_1 TRIG v(clk) VAL='HALF_VDD' RISE=2 TARG v(d) VAL='HALF_VDD' FALL=1
+.meas tran tcq_LH  TRIG v(clk) VAL='HALF_VDD' RISE=2 TARG v(q) VAL='HALF_VDD' RISE=1
+.meas tran thold_0 TRIG v(clk) VAL='HALF_VDD' RISE=3 TARG v(d) VAL='HALF_VDD' RISE=2
+.meas tran tcq_HL  TRIG v(clk) VAL='HALF_VDD' RISE=3 TARG v(q) VAL='HALF_VDD' FALL=1
+
+.control
+echo "=================================================================="
+echo "  SWEEPING HOLD TIME (Look for point where tcq degrades by 5%)    "
+echo "=================================================================="
+destroy all
+
+foreach h_offset 0.15n 0.08n 0.04n 0.02n 0.01n 0.00n -0.01n -0.02n -0.03n -0.04n
+    let th1 = 2.00n + $h_offset
+    let th0 = 4.00n + $h_offset
+    alterparam TH_HOLD1 = $&th1
+    alterparam TH_HOLD0 = $&th0
+    reset
+    run
+end
+
+set curplottitle="YourName-RollNo-Q4-Part1-DFF-HoldSweep"
+set color0=white
+set color1=black
+plot v(clk) v(d)+2.5 v(q)+5.0 xlabel "Time (s)" ylabel "Voltage (V) [Stacked]"
+.endc
+.endext rising clk

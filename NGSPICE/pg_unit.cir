@@ -1,0 +1,63 @@
+* Part-I Q3: Block 2 - Propagate & Generate (P/G) Unit Verification
+.include TSMC_180nm.txt
+
+.param SUPPLY = 1.8
+.param LAMBDA = 0.09u
+.param L_MIN  = {2*LAMBDA}
+.global vdd gnd
+
+Vdd vdd gnd 'SUPPLY'
+
+* =====================================================================
+* Subcircuit: 1-Bit Propagate & Generate Cell
+* Outputs: p = a ^ b, p_bar = ~(a ^ b), g = a & b
+* =====================================================================
+.subckt PG_CELL a b p p_bar g vdd gnd
+* Input Inverters for a and b (1x Unit: Wp=10L, Wn=5L)
+Mpa_inv a_bar a vdd vdd CMOSP W={10*LAMBDA} L={L_MIN}
+Mna_inv a_bar a gnd gnd CMOSN W={5*LAMBDA}  L={L_MIN}
+Mpb_inv b_bar b vdd vdd CMOSP W={10*LAMBDA} L={L_MIN}
+Mnb_inv b_bar b gnd gnd CMOSN W={5*LAMBDA}  L={L_MIN}
+
+* TG-XNOR Core generating p_bar = ~(a ^ b) (Wp=10L, Wn=5L)
+* TG1 passes b when a=1
+Mp_tg1 p_bar a_bar b     vdd CMOSP W={10*LAMBDA} L={L_MIN}
+Mn_tg1 p_bar a     b     gnd CMOSN W={5*LAMBDA}  L={L_MIN}
+* TG2 passes b_bar when a=0
+Mp_tg2 p_bar a     b_bar vdd CMOSP W={10*LAMBDA} L={L_MIN}
+Mn_tg2 p_bar a_bar b_bar gnd CMOSN W={5*LAMBDA}  L={L_MIN}
+
+* Propagate Output Buffer Inverter (2x Unit: Wp=20L, Wn=10L) -> p = a ^ b
+Mp_pbuf p p_bar vdd vdd CMOSP W={20*LAMBDA} L={L_MIN}
+Mn_pbuf p p_bar gnd gnd CMOSN W={10*LAMBDA} L={L_MIN}
+
+* Generate NAND2 Stage (Wp=10L, Wn=10L) -> g_bar = ~(a & b)
+Mp_nand1 g_bar a   vdd   vdd CMOSP W={10*LAMBDA} L={L_MIN}
+Mp_nand2 g_bar b   vdd   vdd CMOSP W={10*LAMBDA} L={L_MIN}
+Mn_nand1 g_bar a   n_and gnd CMOSN W={10*LAMBDA} L={L_MIN}
+Mn_nand2 n_and b   gnd   gnd CMOSN W={10*LAMBDA} L={L_MIN}
+
+* Generate Output Buffer Inverter (1.6x Unit: Wp=16L, Wn=8L) -> g = a & b
+Mp_gbuf g g_bar vdd vdd CMOSP W={16*LAMBDA} L={L_MIN}
+Mn_gbuf g g_bar gnd gnd CMOSN W={8*LAMBDA}  L={L_MIN}
+.ends PG_CELL
+
+* Instantiate P/G Cell with Capacitive Loads
+XPG0 a0 b0 p0 p0_bar g0 vdd gnd PG_CELL
+Cp0  p0 gnd 5f
+Cg0  g0 gnd 5f
+
+* Exhaustive 2-Bit Input Stimuli: (0,0) -> (0,1) -> (1,0) -> (1,1)
+Va a0 gnd PULSE(0 'SUPPLY' 4n 50p 50p 3.95n 8n)
+Vb b0 gnd PULSE(0 'SUPPLY' 2n 50p 50p 1.95n 4n)
+
+.tran 5p 8n
+
+.control
+run
+set curplottitle="205102088-Q3-Part1-PG-Block"
+set color0=white
+set color1=black
+plot v(b0) v(a0)+2.5 v(p0)+5.0 v(g0)+7.5 xlabel "Time (s)" ylabel "Voltage (V) [Stacked]"
+.endc
+.end

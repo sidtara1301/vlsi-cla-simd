@@ -1,0 +1,252 @@
+* NGSPICE file created from pg_block_4bit.ext - technology: scmos
+
+.global Vdd Gnd 
+
+
+* Top level circuit pg_block_4bit
+
+M1000 a_134_202# B2 a_100_202# vdd CMOSP w=0.9u l=0.18u
++  ad=1.782p pd=7.56u as=1.701p ps=7.38u
+M1001 G1 a_20_154# vdd vdd CMOSP w=1.44u l=0.18u
++  ad=1.1664p pd=4.5u as=19.8936p ps=82.08u
+M1002 a_134_106# B1 A1 Gnd CMOSN w=0.45u l=0.18u
++  ad=0.891p pd=5.76u as=0.405p ps=2.7u
+M1003 a_134_10# B0 a_100_10# vdd CMOSP w=0.9u l=0.18u
++  ad=1.782p pd=7.56u as=1.701p ps=7.38u
+M1004 a_134_10# B0 A0 Gnd CMOSN w=0.45u l=0.18u
++  ad=0.891p pd=5.76u as=0.405p ps=2.7u
+M1005 a_100_202# A2 vdd vdd CMOSP w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1006 P2 a_134_202# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=1.296p pd=5.04u as=0p ps=0u
+M1007 a_20_298# A3 gnd Gnd CMOSN w=0.9u l=0.18u
++  ad=1.377p pd=4.86u as=9.7848p ps=50.4u
+M1008 vdd B2 a_20_250# vdd CMOSP w=0.9u l=0.18u
++  ad=0p pd=0u as=1.377p ps=4.86u
+M1009 P1 a_134_106# gnd Gnd CMOSN w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0p ps=0u
+M1010 G0 a_20_58# vdd vdd CMOSP w=1.44u l=0.18u
++  ad=1.1664p pd=4.5u as=0p ps=0u
+M1011 G0 a_20_58# gnd Gnd CMOSN w=0.72u l=0.18u
++  ad=0.5832p pd=3.06u as=0p ps=0u
+M1012 a_134_298# A3 B3 Gnd CMOSN w=0.45u l=0.18u
++  ad=0.891p pd=5.76u as=0.405p ps=2.7u
+M1013 a_100_106# A1 gnd Gnd CMOSN w=0.45u l=0.18u
++  ad=0.4455p pd=2.88u as=0p ps=0u
+M1014 a_20_154# B1 a_20_106# Gnd CMOSN w=0.9u l=0.18u
++  ad=0.891p pd=3.78u as=1.377p ps=4.86u
+M1015 G2 a_20_250# vdd vdd CMOSP w=1.44u l=0.18u
++  ad=1.1664p pd=4.5u as=0p ps=0u
+M1016 a_134_202# B2 A2 Gnd CMOSN w=0.45u l=0.18u
++  ad=0.891p pd=5.76u as=0.405p ps=2.7u
+M1017 a_20_154# A1 vdd vdd CMOSP w=0.9u l=0.18u
++  ad=1.377p pd=4.86u as=0p ps=0u
+M1018 a_134_106# a_100_106# B1 vdd CMOSP w=0.9u l=0.18u
++  ad=1.782p pd=7.56u as=0.81p ps=3.6u
+M1019 G1 a_20_154# gnd Gnd CMOSN w=0.72u l=0.18u
++  ad=0.5832p pd=3.06u as=0p ps=0u
+M1020 a_100_202# A2 gnd Gnd CMOSN w=0.45u l=0.18u
++  ad=0.4455p pd=2.88u as=0p ps=0u
+M1021 P2 a_134_202# gnd Gnd CMOSN w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0p ps=0u
+M1022 a_134_10# a_100_10# B0 vdd CMOSP w=0.9u l=0.18u
++  ad=0p pd=0u as=0.81p ps=3.6u
+M1023 a_134_10# A0 B0 Gnd CMOSN w=0.45u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1024 a_20_250# B2 a_20_202# Gnd CMOSN w=0.9u l=0.18u
++  ad=0.891p pd=3.78u as=1.377p ps=4.86u
+M1025 a_134_298# B3 a_100_298# vdd CMOSP w=0.9u l=0.18u
++  ad=1.782p pd=7.56u as=1.701p ps=7.38u
+M1026 a_20_250# A2 vdd vdd CMOSP w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1027 P3 a_134_298# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=1.296p pd=5.04u as=0p ps=0u
+M1028 a_134_202# a_100_202# B2 vdd CMOSP w=0.9u l=0.18u
++  ad=0p pd=0u as=0.81p ps=3.6u
+M1029 G2 a_20_250# gnd Gnd CMOSN w=0.72u l=0.18u
++  ad=0.5832p pd=3.06u as=0p ps=0u
+M1030 a_100_298# A3 vdd vdd CMOSP w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1031 a_20_106# A1 gnd Gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1032 a_100_10# A0 vdd vdd CMOSP w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1033 a_100_10# A0 gnd Gnd CMOSN w=0.45u l=0.18u
++  ad=0.4455p pd=2.88u as=0p ps=0u
+M1034 vdd B3 a_20_346# vdd CMOSP w=0.9u l=0.18u
++  ad=0p pd=0u as=1.377p ps=4.86u
+M1035 a_134_106# A1 B1 Gnd CMOSN w=0.45u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1036 a_20_58# A0 vdd vdd CMOSP w=0.9u l=0.18u
++  ad=1.377p pd=4.86u as=0p ps=0u
+M1037 a_20_10# A0 gnd Gnd CMOSN w=0.9u l=0.18u
++  ad=1.377p pd=4.86u as=0p ps=0u
+M1038 a_134_298# B3 A3 Gnd CMOSN w=0.45u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1039 G3 a_20_346# vdd vdd CMOSP w=1.44u l=0.18u
++  ad=1.1664p pd=4.5u as=0p ps=0u
+M1040 a_100_298# A3 gnd Gnd CMOSN w=0.45u l=0.18u
++  ad=0.4455p pd=2.88u as=0p ps=0u
+M1041 P3 a_134_298# gnd Gnd CMOSN w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0p ps=0u
+M1042 a_20_202# A2 gnd Gnd CMOSN w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1043 a_134_202# A2 B2 Gnd CMOSN w=0.45u l=0.18u
++  ad=0p pd=0u as=0.405p ps=2.7u
+M1044 a_20_346# B3 a_20_298# Gnd CMOSN w=0.9u l=0.18u
++  ad=0.891p pd=3.78u as=0p ps=0u
+M1045 a_134_106# B1 a_100_106# vdd CMOSP w=0.9u l=0.18u
++  ad=0p pd=0u as=1.701p ps=7.38u
+M1046 G3 a_20_346# gnd Gnd CMOSN w=0.72u l=0.18u
++  ad=0.5832p pd=3.06u as=0p ps=0u
+M1047 P1 a_134_106# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=1.296p pd=5.04u as=0p ps=0u
+M1048 vdd B0 a_20_58# vdd CMOSP w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1049 a_20_346# A3 vdd vdd CMOSP w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1050 a_100_106# A1 vdd vdd CMOSP w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1051 a_20_58# B0 a_20_10# Gnd CMOSN w=0.9u l=0.18u
++  ad=0.891p pd=3.78u as=0p ps=0u
+M1052 a_134_298# a_100_298# B3 vdd CMOSP w=0.9u l=0.18u
++  ad=0p pd=0u as=0.81p ps=3.6u
+M1053 vdd B1 a_20_154# vdd CMOSP w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1054 P0 a_134_10# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=1.296p pd=5.04u as=0p ps=0u
+M1055 P0 a_134_10# gnd Gnd CMOSN w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0p ps=0u
+C0 gnd B2 0.04fF
+C1 vdd B1 0.16fF
+C2 A2 G2 0.10fF
+C3 a_134_10# A0 0.24fF
+C4 a_100_298# gnd 0.04fF
+C5 vdd a_134_106# 0.13fF
+C6 A3 gnd 0.04fF
+C7 vdd a_20_250# 0.24fF
+C8 vdd a_100_202# 0.15fF
+C9 A3 G3 0.10fF
+C10 vdd gnd 1.86fF
+C11 a_20_346# A3 0.09fF
+C12 vdd G3 0.04fF
+C13 a_134_298# B3 0.14fF
+C14 gnd G0 0.04fF
+C15 A1 G1 0.10fF
+C16 vdd a_20_346# 0.24fF
+C17 gnd a_20_58# 0.10fF
+C18 a_134_106# B1 0.14fF
+C19 a_20_154# A1 0.09fF
+C20 vdd P0 0.08fF
+C21 gnd P1 0.04fF
+C22 gnd B1 0.04fF
+C23 vdd B0 0.16fF
+C24 gnd a_134_106# 0.13fF
+C25 vdd a_134_10# 0.13fF
+C26 B0 G0 0.10fF
+C27 A0 a_100_10# 0.51fF
+C28 gnd a_20_250# 0.10fF
+C29 vdd a_100_106# 0.15fF
+C30 gnd a_100_202# 0.04fF
+C31 a_134_202# B2 0.14fF
+C32 a_20_58# B0 0.16fF
+C33 B2 G2 0.10fF
+C34 vdd A1 0.13fF
+C35 A2 B2 0.86fF
+C36 G3 gnd 0.04fF
+C37 a_20_346# gnd 0.10fF
+C38 B3 a_100_298# 0.55fF
+C39 vdd a_134_202# 0.13fF
+C40 vdd G2 0.04fF
+C41 a_134_298# a_100_298# 0.21fF
+C42 vdd P3 0.08fF
+C43 a_20_346# G3 0.02fF
+C44 A3 B3 0.86fF
+C45 vdd A2 0.13fF
+C46 gnd P0 0.04fF
+C47 B1 a_100_106# 0.55fF
+C48 a_134_298# A3 0.24fF
+C49 vdd B3 0.16fF
+C50 gnd B0 0.04fF
+C51 a_134_106# a_100_106# 0.21fF
+C52 a_20_154# G1 0.02fF
+C53 A1 B1 0.86fF
+C54 vdd a_134_298# 0.13fF
+C55 gnd a_134_10# 0.13fF
+C56 a_134_106# A1 0.24fF
+C57 gnd a_100_106# 0.04fF
+C58 vdd a_100_10# 0.15fF
+C59 gnd A1 0.04fF
+C60 vdd A0 0.13fF
+C61 a_134_202# a_100_202# 0.21fF
+C62 a_20_250# G2 0.02fF
+C63 A0 G0 0.10fF
+C64 gnd a_134_202# 0.13fF
+C65 a_20_250# A2 0.09fF
+C66 gnd G2 0.04fF
+C67 vdd G1 0.04fF
+C68 A2 a_100_202# 0.51fF
+C69 a_134_10# B0 0.14fF
+C70 a_20_58# A0 0.09fF
+C71 P3 gnd 0.04fF
+C72 gnd A2 0.04fF
+C73 vdd a_20_154# 0.24fF
+C74 B3 gnd 0.04fF
+C75 vdd P2 0.08fF
+C76 B3 G3 0.10fF
+C77 A3 a_100_298# 0.51fF
+C78 a_134_298# gnd 0.13fF
+C79 vdd B2 0.16fF
+C80 a_20_346# B3 0.16fF
+C81 vdd a_100_298# 0.15fF
+C82 gnd a_100_10# 0.04fF
+C83 B1 G1 0.10fF
+C84 A1 a_100_106# 0.51fF
+C85 vdd A3 0.13fF
+C86 gnd A0 0.04fF
+C87 a_20_154# B1 0.16fF
+C88 gnd G1 0.04fF
+C89 vdd G0 0.04fF
+C90 gnd a_20_154# 0.10fF
+C91 vdd a_20_58# 0.24fF
+C92 B0 a_100_10# 0.55fF
+C93 gnd P2 0.04fF
+C94 a_20_250# B2 0.16fF
+C95 vdd P1 0.08fF
+C96 a_134_10# a_100_10# 0.21fF
+C97 a_20_58# G0 0.02fF
+C98 A0 B0 0.86fF
+C99 B2 a_100_202# 0.55fF
+C100 a_134_202# A2 0.24fF
+C101 P0 Gnd 0.12fF
+C102 a_100_10# Gnd 0.93fF
+C103 G0 Gnd 0.12fF
+C104 B0 Gnd 0.95fF
+C105 A0 Gnd 1.02fF
+C106 a_20_58# Gnd 0.41fF
+C107 a_134_10# Gnd 1.23fF
+C108 P1 Gnd 0.12fF
+C109 a_100_106# Gnd 0.93fF
+C110 G1 Gnd 0.12fF
+C111 B1 Gnd 0.90fF
+C112 A1 Gnd 0.90fF
+C113 a_20_154# Gnd 0.41fF
+C114 a_134_106# Gnd 1.23fF
+C115 P2 Gnd 0.12fF
+C116 a_100_202# Gnd 0.93fF
+C117 G2 Gnd 0.12fF
+C118 B2 Gnd 0.90fF
+C119 A2 Gnd 0.90fF
+C120 a_20_250# Gnd 0.41fF
+C121 a_134_202# Gnd 1.23fF
+C122 gnd Gnd 0.39fF
+C123 P3 Gnd 0.12fF
+C124 a_100_298# Gnd 0.93fF
+C125 G3 Gnd 0.12fF
+C126 B3 Gnd 0.90fF
+C127 A3 Gnd 0.90fF
+C128 a_20_346# Gnd 0.41fF
+C129 a_134_298# Gnd 1.23fF
+C130 vdd Gnd 42.04fF
+.end
+

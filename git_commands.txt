@@ -1,0 +1,13 @@
+To ignore some local files: echo "node_modules/" >> .gitignore
+echo ".venv/" >> .gitignore
+
+on 2nd OS:
+git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
+git config core.autocrlf true
+
+Normal updates:
+git add .
+git commit -m " "
+git push
+
+git pull

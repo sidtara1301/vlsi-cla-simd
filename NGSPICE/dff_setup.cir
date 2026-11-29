@@ -1,0 +1,73 @@
+* Part-I Q4(b): Automated Setup Time (t_setup) Sweep Testbench
+.include TSMC_180nm.txt
+
+.param SUPPLY   = 1.8
+.param HALF_VDD = 0.9
+.param LAMBDA   = 0.09u
+.param L_MIN    = {2*LAMBDA}
+.param TD_FALL  = 3.50n
+.param TD_RISE  = 1.50n
+.global vdd gnd
+
+Vdd vdd gnd 'SUPPLY'
+
+.subckt TSPC_DFF d clk q vdd gnd
+Mp1 n1  d   vdd vdd CMOSP W={20*LAMBDA} L={L_MIN}
+Mp2 x   clk n1  vdd CMOSP W={20*LAMBDA} L={L_MIN}
+Mn1 x   d   gnd gnd CMOSN W={5*LAMBDA}  L={L_MIN}
+Mp3 y   clk vdd vdd CMOSP W={8*LAMBDA}  L={L_MIN}
+Mn2 y   x   n2  gnd CMOSN W={12*LAMBDA} L={L_MIN}
+Mn3 n2  clk gnd gnd CMOSN W={12*LAMBDA} L={L_MIN}
+Mp4 qb  y   vdd vdd CMOSP W={10*LAMBDA} L={L_MIN}
+Mn4 qb  clk n3  gnd CMOSN W={10*LAMBDA} L={L_MIN}
+Mn5 n3  y   gnd gnd CMOSN W={10*LAMBDA} L={L_MIN}
+Mp5 q   qb  vdd vdd CMOSP W={14*LAMBDA} L={L_MIN}
+Mn6 q   qb  gnd gnd CMOSN W={7*LAMBDA}  L={L_MIN}
+.ends TSPC_DFF
+
+.subckt LOAD_INV in out vdd gnd
+Mp out in vdd vdd CMOSP W={20*LAMBDA} L={L_MIN}
+Mn out in gnd gnd CMOSN W={10*LAMBDA} L={L_MIN}
+.ends LOAD_INV
+
+XDFF  d clk q      vdd gnd TSPC_DFF
+XLOAD q q_bar_load vdd gnd LOAD_INV
+
+* Clock: Rising edge 2 at t=2ns (50% VDD at 2.025ns), Rising edge 3 at t=4ns (50% VDD at 4.025ns)
+Vclk clk gnd PULSE(0 'SUPPLY' 0n 50p 50p 0.95n 2n)
+
+* Data tests both 0->1 setup at 2ns edge (TD_RISE) and 1->0 setup at 4ns edge (TD_FALL)
+Vd   d   gnd PWL(0n 0  'TD_RISE' 0  'TD_RISE+50p' 'SUPPLY'  'TD_FALL' 'SUPPLY'  'TD_FALL+50p' 0  6n 0)
+
+.tran 1p 5n
+
+* Measure Setup Time and corresponding Tcq for 0->1 (at 2ns CLK) and 1->0 (at 4ns CLK)
+.meas tran tsu_LH  TRIG v(d)   VAL='HALF_VDD' RISE=1 TARG v(clk) VAL='HALF_VDD' RISE=2
+.meas tran tcq_LH  TRIG v(clk) VAL='HALF_VDD' RISE=2 TARG v(q)   VAL='HALF_VDD' RISE=1
+.meas tran tsu_HL  TRIG v(d)   VAL='HALF_VDD' FALL=1 TARG v(clk) VAL='HALF_VDD' RISE=3
+.meas tran tcq_HL  TRIG v(clk) VAL='HALF_VDD' RISE=3 TARG v(q)   VAL='HALF_VDD' FALL=1
+
+.control
+echo "=================================================================="
+echo "  SWEEPING SETUP TIME (Look for point where tcq degrades by 5%)   "
+echo "=================================================================="
+* Clear previous simulation data to prevent dataset numbering issues
+destroy all 
+
+foreach offset 0.50n 0.20n 0.12n 0.10n 0.08n 0.06n 0.05n 0.04n 0.03n 0.02n 0.01n
+    let tr = 2.00n - $offset
+    let tf = 4.00n - $offset
+    alterparam TD_RISE = $&tr
+    alterparam TD_FALL = $&tf
+    reset
+    run
+end
+
+set curplottitle="YourName-RollNo-Q4-Part1-DFF-SetupSweep"
+set color0=white
+set color1=black
+
+* Plot only the final sweep iteration to visualize the failure case
+plot v(clk) v(d)+2.5 v(q)+5.0 xlabel "Time (s)" ylabel "Voltage (V) [Stacked]"
+.endc
+.end

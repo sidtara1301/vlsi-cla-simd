@@ -1,0 +1,55 @@
+* NGSPICE file created from tspc_dff.ext - technology: scmos
+
+.global Vdd Gnd 
+
+
+* Top level circuit tspc_dff
+
+M1000 X CLK a_20_60# vdd CMOSP w=0.9u l=0.18u
++  ad=0.891p pd=3.78u as=1.377p ps=4.86u
+M1001 X D gnd Gnd CMOSN w=0.9u l=0.18u
++  ad=0.891p pd=3.78u as=2.6406p ps=12.96u
+M1002 a_124_10# Y gnd Gnd CMOSN w=0.63u l=0.18u
++  ad=0.9639p pd=4.32u as=0p ps=0u
+M1003 a_72_10# CLK gnd Gnd CMOSN w=0.9u l=0.18u
++  ad=1.377p pd=4.86u as=0p ps=0u
+M1004 Q QB gnd Gnd CMOSN w=0.63u l=0.18u
++  ad=0.4536p pd=2.7u as=0p ps=0u
+M1005 a_20_60# D vdd vdd CMOSP w=0.9u l=0.18u
++  ad=0p pd=0u as=3.9528p ps=16.2u
+M1006 QB Y vdd vdd CMOSP w=1.44u l=0.18u
++  ad=1.4256p pd=4.86u as=0p ps=0u
+M1007 Y CLK vdd vdd CMOSP w=0.9u l=0.18u
++  ad=0.891p pd=3.78u as=0p ps=0u
+M1008 Q QB vdd vdd CMOSP w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1009 QB CLK a_124_10# Gnd CMOSN w=0.63u l=0.18u
++  ad=0.6237p pd=3.24u as=0p ps=0u
+M1010 Y X a_72_10# Gnd CMOSN w=0.9u l=0.18u
++  ad=0.891p pd=3.78u as=0p ps=0u
+C0 gnd QB 0.04fF
+C1 X gnd 0.04fF
+C2 vdd Y 0.10fF
+C3 gnd Q 0.04fF
+C4 QB Y 0.04fF
+C5 vdd D 0.06fF
+C6 X Y 0.04fF
+C7 vdd QB 0.13fF
+C8 X vdd 0.03fF
+C9 CLK Y 0.23fF
+C10 vdd Q 0.07fF
+C11 CLK vdd 0.13fF
+C12 gnd Y 0.04fF
+C13 CLK D 0.05fF
+C14 CLK QB 0.14fF
+C15 X CLK 0.32fF
+C16 gnd Gnd 0.30fF
+C17 Q Gnd 0.13fF
+C18 X Gnd 1.01fF
+C19 CLK Gnd 1.34fF
+C20 D Gnd 0.47fF
+C21 QB Gnd 0.93fF
+C22 Y Gnd 0.31fF
+C23 vdd Gnd 8.20fF
+.end
+

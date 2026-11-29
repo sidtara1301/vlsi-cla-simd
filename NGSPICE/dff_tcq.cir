@@ -1,0 +1,76 @@
+* Part-I Q4(a): Nominal Clock-to-Q Delay (t_cq) Characterization
+.include TSMC_180nm.txt
+
+.param SUPPLY = 1.8
+.param HALF_VDD = 0.9
+.param LAMBDA = 0.09u
+.param L_MIN  = {2*LAMBDA}
+.global vdd gnd
+
+Vdd vdd gnd 'SUPPLY'
+
+* =====================================================================
+* Subcircuit: 11T Positive-Edge TSPC D Flip-Flop
+* =====================================================================
+.subckt TSPC_DFF d clk q vdd gnd
+Mp1 n1  d   vdd vdd CMOSP W={20*LAMBDA} L={L_MIN}
++ AS={5*20*LAMBDA*LAMBDA} PS={10*LAMBDA+40*LAMBDA} AD={5*20*LAMBDA*LAMBDA} PD={10*LAMBDA+40*LAMBDA}
+Mp2 x   clk n1  vdd CMOSP W={20*LAMBDA} L={L_MIN}
++ AS={5*20*LAMBDA*LAMBDA} PS={10*LAMBDA+40*LAMBDA} AD={5*20*LAMBDA*LAMBDA} PD={10*LAMBDA+40*LAMBDA}
+Mn1 x   d   gnd gnd CMOSN W={5*LAMBDA}  L={L_MIN}
++ AS={5*5*LAMBDA*LAMBDA}  PS={10*LAMBDA+10*LAMBDA} AD={5*5*LAMBDA*LAMBDA}  PD={10*LAMBDA+10*LAMBDA}
+
+Mp3 y   clk vdd vdd CMOSP W={8*LAMBDA}  L={L_MIN}
++ AS={5*8*LAMBDA*LAMBDA}  PS={10*LAMBDA+16*LAMBDA} AD={5*8*LAMBDA*LAMBDA}  PD={10*LAMBDA+16*LAMBDA}
+Mn2 y   x   n2  gnd CMOSN W={12*LAMBDA} L={L_MIN}
++ AS={5*12*LAMBDA*LAMBDA} PS={10*LAMBDA+24*LAMBDA} AD={5*12*LAMBDA*LAMBDA} PD={10*LAMBDA+24*LAMBDA}
+Mn3 n2  clk gnd gnd CMOSN W={12*LAMBDA} L={L_MIN}
++ AS={5*12*LAMBDA*LAMBDA} PS={10*LAMBDA+24*LAMBDA} AD={5*12*LAMBDA*LAMBDA} PD={10*LAMBDA+24*LAMBDA}
+
+Mp4 qb  y   vdd vdd CMOSP W={10*LAMBDA} L={L_MIN}
++ AS={5*10*LAMBDA*LAMBDA} PS={10*LAMBDA+20*LAMBDA} AD={5*10*LAMBDA*LAMBDA} PD={10*LAMBDA+20*LAMBDA}
+Mn4 qb  clk n3  gnd CMOSN W={10*LAMBDA} L={L_MIN}
++ AS={5*10*LAMBDA*LAMBDA} PS={10*LAMBDA+20*LAMBDA} AD={5*10*LAMBDA*LAMBDA} PD={10*LAMBDA+20*LAMBDA}
+Mn5 n3  y   gnd gnd CMOSN W={10*LAMBDA} L={L_MIN}
++ AS={5*10*LAMBDA*LAMBDA} PS={10*LAMBDA+20*LAMBDA} AD={5*10*LAMBDA*LAMBDA} PD={10*LAMBDA+20*LAMBDA}
+
+Mp5 q   qb  vdd vdd CMOSP W={14*LAMBDA} L={L_MIN}
++ AS={5*14*LAMBDA*LAMBDA} PS={10*LAMBDA+28*LAMBDA} AD={5*14*LAMBDA*LAMBDA} PD={10*LAMBDA+28*LAMBDA}
+Mn6 q   qb  gnd gnd CMOSN W={7*LAMBDA}  L={L_MIN}
++ AS={5*7*LAMBDA*LAMBDA}  PS={10*LAMBDA+14*LAMBDA} AD={5*7*LAMBDA*LAMBDA}  PD={10*LAMBDA+14*LAMBDA}
+.ends TSPC_DFF
+
+* =====================================================================
+* Subcircuit: Standard Output Load Inverter (Wp/Wn = 20L/10L)
+* =====================================================================
+.subckt LOAD_INV in out vdd gnd
+Mp out in vdd vdd CMOSP W={20*LAMBDA} L={L_MIN}
+Mn out in gnd gnd CMOSN W={10*LAMBDA} L={L_MIN}
+.ends LOAD_INV
+
+XDFF  d clk q      vdd gnd TSPC_DFF
+XLOAD q q_bar_load vdd gnd LOAD_INV
+
+* Clock: Rising edges at 2ns and 4ns (50ps slew)
+Vclk clk gnd PULSE(0 'SUPPLY' 0n 50p 50p 0.95n 2n)
+
+* Data: Rises at 1ns (captured at 2ns CLK edge), Falls at 3ns (captured at 4ns CLK edge)
+Vd   d   gnd PWL(0n 0  1.0n 0  1.05n 'SUPPLY'  3.0n 'SUPPLY'  3.05n 0  6n 0)
+
+.tran 1p 5n
+
+* =====================================================================
+* .MEAS Commands for Nominal Clock-to-Q Delay (50% VDD = 0.9V)
+* =====================================================================
+.meas tran tcq_LH TRIG v(clk) VAL='HALF_VDD' RISE=2 TARG v(q) VAL='HALF_VDD' RISE=1
+.meas tran tcq_HL TRIG v(clk) VAL='HALF_VDD' RISE=3 TARG v(q) VAL='HALF_VDD' FALL=1
+.meas tran tcq_max PARAM='max(tcq_LH, tcq_HL)'
+
+.control
+run
+set curplottitle="2025102088-Q4-Part1-DFF-Tcq"
+set color0=white
+set color1=black
+plot v(clk) v(d)+2.5 v(q)+5.0 xlabel "Time (s)" ylabel "Voltage (V) [Stacked]"
+.endc
+.end
