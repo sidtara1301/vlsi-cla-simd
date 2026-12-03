@@ -5,1121 +5,1121 @@
 
 * Top level circuit cla_adder_4bit
 
-M1000 a_382_489# G0 a_588_489# Gnd nfet w=0.99u l=0.18u
+M1000 a_382_489# G0 a_588_489# Gnd CMOSN w=0.99u l=0.18u
 +  ad=4.9005p pd=19.8u as=1.5147p ps=5.04u
-M1001 S2 a_1130_376# gnd Gnd nfet w=1.08u l=0.18u
+M1001 S2 a_1130_376# gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=0.7776p pd=3.6u as=90.234p ps=387.36u
-M1002 S0_inv S0 vdd vdd pfet w=1.8u l=0.18u
+M1002 S0_inv S0 vdd vdd CMOSP w=1.8u l=0.18u
 +  ad=1.296p pd=5.04u as=117.45p ps=447.48u
-M1003 a_419_599# P3 a_382_599# vdd pfet w=1.53u l=0.18u
+M1003 a_419_599# P3 a_382_599# vdd CMOSP w=1.53u l=0.18u
 +  ad=6.0588p pd=17.1u as=4.4064p ps=14.94u
-M1004 a_n210_9# clk a_n210_60# vdd pfet w=0.72u l=0.18u
+M1004 a_n210_9# clk a_n210_60# vdd CMOSP w=0.72u l=0.18u
 +  ad=0.7128p pd=3.42u as=1.1016p ps=4.5u
-M1005 a_1078_220# clk vdd vdd pfet w=0.54u l=0.18u
+M1005 a_1078_220# clk vdd vdd CMOSP w=0.54u l=0.18u
 +  ad=0.5346p pd=3.06u as=0p ps=0u
-M1006 S2_inv S2 gnd Gnd nfet w=0.9u l=0.18u
+M1006 S2_inv S2 gnd Gnd CMOSN w=0.9u l=0.18u
 +  ad=0.648p pd=3.24u as=0p ps=0u
-M1007 a_874_170# a_840_169# C1 vdd pfet w=1.8u l=0.18u
+M1007 a_874_170# a_840_169# C1 vdd CMOSP w=1.8u l=0.18u
 +  ad=3.2076p pd=10.44u as=3.3696p ps=11.34u
-M1008 a_1026_220# S1_comb vdd vdd pfet w=0.72u l=0.18u
+M1008 a_1026_220# S1_comb vdd vdd CMOSP w=0.72u l=0.18u
 +  ad=1.1016p pd=4.5u as=0p ps=0u
-M1009 a_382_489# C0 a_550_599# vdd pfet w=1.53u l=0.18u
+M1009 a_382_489# C0 a_550_599# vdd CMOSP w=1.53u l=0.18u
 +  ad=6.1965p pd=17.28u as=10.7406p ps=29.34u
-M1010 a_n106_536# clk a_n106_489# Gnd nfet w=1.08u l=0.18u
+M1010 a_n106_536# clk a_n106_489# Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=1.6524p ps=5.22u
-M1011 a_134_330# a_100_329# B2 vdd pfet w=1.8u l=0.18u
+M1011 a_134_330# a_100_329# B2 vdd CMOSP w=1.8u l=0.18u
 +  ad=3.2076p pd=10.44u as=2.9808p ps=10.62u
-M1012 a_382_169# C0 a_419_279# vdd pfet w=1.53u l=0.18u
+M1012 a_382_169# C0 a_419_279# vdd CMOSP w=1.53u l=0.18u
 +  ad=3.8556p pd=11.16u as=6.0588p ps=17.1u
-M1013 a_1078_220# a_1026_169# a_1078_169# Gnd nfet w=1.08u l=0.18u
+M1013 a_1078_220# a_1026_169# a_1078_169# Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=1.6524p ps=5.22u
-M1014 a_n440_329# clk a_n440_380# vdd pfet w=0.72u l=0.18u
+M1014 a_n440_329# clk a_n440_380# vdd CMOSP w=0.72u l=0.18u
 +  ad=0.7128p pd=3.42u as=1.1016p ps=4.5u
-M1015 vdd B0 a_20_60# vdd pfet w=1.44u l=0.18u
+M1015 vdd B0 a_20_60# vdd CMOSP w=1.44u l=0.18u
 +  ad=0p pd=0u as=2.2032p ps=5.94u
-M1016 a_20_489# A3 gnd Gnd nfet w=0.99u l=0.18u
+M1016 a_20_489# A3 gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=1.5147p pd=5.04u as=0p ps=0u
-M1017 a_1130_536# clk a_1130_489# Gnd nfet w=1.08u l=0.18u
+M1017 a_1130_536# clk a_1130_489# Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=1.6524p ps=5.22u
-M1018 S2 a_1130_376# vdd vdd pfet w=1.89u l=0.18u
+M1018 S2 a_1130_376# vdd vdd CMOSP w=1.89u l=0.18u
 +  ad=1.3608p pd=5.22u as=0p ps=0u
-M1019 a_n336_216# a_n388_220# vdd vdd pfet w=1.8u l=0.18u
+M1019 a_n336_216# a_n388_220# vdd vdd CMOSP w=1.8u l=0.18u
 +  ad=1.782p pd=5.58u as=0p ps=0u
-M1020 a_382_169# G0 a_419_169# Gnd nfet w=0.99u l=0.18u
+M1020 a_382_169# G0 a_419_169# Gnd CMOSN w=0.99u l=0.18u
 +  ad=2.9403p pd=11.88u as=1.5147p ps=5.04u
-M1021 a_134_330# B2 a_100_329# vdd pfet w=1.44u l=0.18u
+M1021 a_134_330# B2 a_100_329# vdd CMOSP w=1.44u l=0.18u
 +  ad=0p pd=0u as=3.078p ps=10.26u
-M1022 B3 a_n106_536# vdd vdd pfet w=1.89u l=0.18u
+M1022 B3 a_n106_536# vdd vdd CMOSP w=1.89u l=0.18u
 +  ad=2.9808p pd=10.62u as=0p ps=0u
-M1023 a_874_490# C3 a_840_489# vdd pfet w=1.44u l=0.18u
+M1023 a_874_490# C3 a_840_489# vdd CMOSP w=1.44u l=0.18u
 +  ad=3.2076p pd=10.44u as=3.078p ps=10.26u
-M1024 a_n210_380# B2_in vdd vdd pfet w=0.72u l=0.18u
+M1024 a_n210_380# B2_in vdd vdd CMOSP w=0.72u l=0.18u
 +  ad=1.1016p pd=4.5u as=0p ps=0u
-M1025 a_n158_380# clk vdd vdd pfet w=0.54u l=0.18u
+M1025 a_n158_380# clk vdd vdd CMOSP w=0.54u l=0.18u
 +  ad=0.5346p pd=3.06u as=0p ps=0u
-M1026 vdd B1 a_20_220# vdd pfet w=1.44u l=0.18u
+M1026 vdd B1 a_20_220# vdd CMOSP w=1.44u l=0.18u
 +  ad=0p pd=0u as=2.2032p ps=5.94u
-M1027 a_1078_60# a_1026_9# a_1078_9# Gnd nfet w=1.08u l=0.18u
+M1027 a_1078_60# a_1026_9# a_1078_9# Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=1.6524p ps=5.22u
-M1028 a_n106_n40# a_n158_n36# vdd vdd pfet w=1.8u l=0.18u
+M1028 a_n106_n40# a_n158_n36# vdd vdd CMOSP w=1.8u l=0.18u
 +  ad=1.782p pd=5.58u as=0p ps=0u
-M1029 S0_comb a_874_10# gnd Gnd nfet w=0.99u l=0.18u
+M1029 S0_comb a_874_10# gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0.7128p pd=3.42u as=0p ps=0u
-M1030 a_n158_380# a_n210_329# a_n158_329# Gnd nfet w=1.08u l=0.18u
+M1030 a_n158_380# a_n210_329# a_n158_329# Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=1.6524p ps=5.22u
-M1031 C2 a_382_169# vdd vdd pfet w=2.16u l=0.18u
+M1031 C2 a_382_169# vdd vdd CMOSP w=2.16u l=0.18u
 +  ad=3.3696p pd=11.34u as=0p ps=0u
-M1032 S3 a_1130_536# gnd Gnd nfet w=1.08u l=0.18u
+M1032 S3 a_1130_536# gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=0.7776p pd=3.6u as=0p ps=0u
-M1033 a_n440_329# A2_in gnd Gnd nfet w=1.08u l=0.18u
+M1033 a_n440_329# A2_in gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=0p ps=0u
-M1034 a_n388_329# clk gnd Gnd nfet w=1.08u l=0.18u
+M1034 a_n388_329# clk gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.6524p pd=5.22u as=0p ps=0u
-M1035 a_n336_329# a_n388_380# gnd Gnd nfet w=1.08u l=0.18u
+M1035 a_n336_329# a_n388_380# gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.6524p pd=5.22u as=0p ps=0u
-M1036 a_1130_169# a_1078_220# gnd Gnd nfet w=1.08u l=0.18u
+M1036 a_1130_169# a_1078_220# gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.6524p pd=5.22u as=0p ps=0u
-M1037 a_475_439# P2 a_419_439# vdd pfet w=1.53u l=0.18u
+M1037 a_475_439# P2 a_419_439# vdd CMOSP w=1.53u l=0.18u
 +  ad=9.0882p pd=27.18u as=6.0588p ps=17.1u
-M1038 a_874_330# a_840_329# C2 vdd pfet w=1.8u l=0.18u
+M1038 a_874_330# a_840_329# C2 vdd CMOSP w=1.8u l=0.18u
 +  ad=3.2076p pd=10.44u as=0p ps=0u
-M1039 a_1078_380# clk vdd vdd pfet w=0.54u l=0.18u
+M1039 a_1078_380# clk vdd vdd CMOSP w=0.54u l=0.18u
 +  ad=0.5346p pd=3.06u as=0p ps=0u
-M1040 S3_inv S3 gnd Gnd nfet w=0.9u l=0.18u
+M1040 S3_inv S3 gnd Gnd CMOSN w=0.9u l=0.18u
 +  ad=0.648p pd=3.24u as=0p ps=0u
-M1041 a_1026_380# S2_comb vdd vdd pfet w=0.72u l=0.18u
+M1041 a_1026_380# S2_comb vdd vdd CMOSP w=0.72u l=0.18u
 +  ad=1.1016p pd=4.5u as=0p ps=0u
-M1042 C0 a_n106_n40# gnd Gnd nfet w=1.08u l=0.18u
+M1042 C0 a_n106_n40# gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.2636p pd=6.48u as=0p ps=0u
-M1043 B0 a_n106_56# vdd vdd pfet w=1.89u l=0.18u
+M1043 B0 a_n106_56# vdd vdd CMOSP w=1.89u l=0.18u
 +  ad=2.9808p pd=10.62u as=0p ps=0u
-M1044 a_100_9# A0 vdd vdd pfet w=1.8u l=0.18u
+M1044 a_100_9# A0 vdd vdd CMOSP w=1.8u l=0.18u
 +  ad=3.078p pd=10.26u as=0p ps=0u
-M1045 P0 a_134_10# gnd Gnd nfet w=0.99u l=0.18u
+M1045 P0 a_134_10# gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=1.3608p pd=6.66u as=0p ps=0u
-M1046 a_475_439# P1 a_382_329# vdd pfet w=1.53u l=0.18u
+M1046 a_475_439# P1 a_382_329# vdd CMOSP w=1.53u l=0.18u
 +  ad=0p pd=0u as=4.6818p ps=12.24u
-M1047 a_n158_9# clk gnd Gnd nfet w=1.08u l=0.18u
+M1047 a_n158_9# clk gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.6524p pd=5.22u as=0p ps=0u
-M1048 a_874_170# C1 P1 Gnd nfet w=0.72u l=0.18u
+M1048 a_874_170# C1 P1 Gnd CMOSN w=0.72u l=0.18u
 +  ad=1.2474p pd=6.48u as=1.3608p ps=6.66u
-M1049 a_n336_376# a_n388_380# vdd vdd pfet w=1.8u l=0.18u
+M1049 a_n336_376# a_n388_380# vdd vdd CMOSP w=1.8u l=0.18u
 +  ad=1.782p pd=5.58u as=0p ps=0u
-M1050 a_550_329# P2 gnd Gnd nfet w=0.99u l=0.18u
+M1050 a_550_329# P2 gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=1.5147p pd=5.04u as=0p ps=0u
-M1051 vdd B2 a_20_380# vdd pfet w=1.44u l=0.18u
+M1051 vdd B2 a_20_380# vdd CMOSP w=1.44u l=0.18u
 +  ad=0p pd=0u as=2.2032p ps=5.94u
-M1052 a_n388_9# clk gnd Gnd nfet w=1.08u l=0.18u
+M1052 a_n388_9# clk gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.6524p pd=5.22u as=0p ps=0u
-M1053 a_134_490# a_100_489# B3 vdd pfet w=1.8u l=0.18u
+M1053 a_134_490# a_100_489# B3 vdd CMOSP w=1.8u l=0.18u
 +  ad=3.2076p pd=10.44u as=0p ps=0u
-M1054 a_475_439# G0 a_419_439# vdd pfet w=1.53u l=0.18u
+M1054 a_475_439# G0 a_419_439# vdd CMOSP w=1.53u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1055 a_1078_380# a_1026_329# a_1078_329# Gnd nfet w=1.08u l=0.18u
+M1055 a_1078_380# a_1026_329# a_1078_329# Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=1.6524p ps=5.22u
-M1056 a_n106_n40# clk a_n106_n87# Gnd nfet w=1.08u l=0.18u
+M1056 a_n106_n40# clk a_n106_n87# Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=1.6524p ps=5.22u
-M1057 a_n440_489# clk a_n440_540# vdd pfet w=0.72u l=0.18u
+M1057 a_n440_489# clk a_n440_540# vdd CMOSP w=0.72u l=0.18u
 +  ad=0.7128p pd=3.42u as=1.1016p ps=4.5u
-M1058 a_n158_540# a_n210_489# a_n158_489# Gnd nfet w=1.08u l=0.18u
+M1058 a_n158_540# a_n210_489# a_n158_489# Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=1.6524p ps=5.22u
-M1059 a_134_10# B0 a_100_9# vdd pfet w=1.44u l=0.18u
+M1059 a_134_10# B0 a_100_9# vdd CMOSP w=1.44u l=0.18u
 +  ad=3.2076p pd=10.44u as=0p ps=0u
-M1060 a_n440_489# A3_in gnd Gnd nfet w=1.08u l=0.18u
+M1060 a_n440_489# A3_in gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=0p ps=0u
-M1061 a_n388_489# clk gnd Gnd nfet w=1.08u l=0.18u
+M1061 a_n388_489# clk gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.6524p pd=5.22u as=0p ps=0u
-M1062 S3 a_1130_536# vdd vdd pfet w=1.89u l=0.18u
+M1062 S3 a_1130_536# vdd vdd CMOSP w=1.89u l=0.18u
 +  ad=1.3608p pd=5.22u as=0p ps=0u
-M1063 a_382_329# G1 a_419_329# Gnd nfet w=0.99u l=0.18u
+M1063 a_382_329# G1 a_419_329# Gnd CMOSN w=0.99u l=0.18u
 +  ad=3.9204p pd=15.84u as=1.5147p ps=5.04u
-M1064 a_419_9# P0 gnd Gnd nfet w=0.99u l=0.18u
+M1064 a_419_9# P0 gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=1.5147p pd=5.04u as=0p ps=0u
-M1065 a_n440_60# A0_in vdd vdd pfet w=0.72u l=0.18u
+M1065 a_n440_60# A0_in vdd vdd CMOSP w=0.72u l=0.18u
 +  ad=1.1016p pd=4.5u as=0p ps=0u
-M1066 a_382_489# P1 a_550_599# vdd pfet w=1.53u l=0.18u
+M1066 a_382_489# P1 a_550_599# vdd CMOSP w=1.53u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1067 a_n336_489# a_n388_540# gnd Gnd nfet w=1.08u l=0.18u
+M1067 a_n336_489# a_n388_540# gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.6524p pd=5.22u as=0p ps=0u
-M1068 a_475_439# C0 a_382_329# vdd pfet w=1.53u l=0.18u
+M1068 a_475_439# C0 a_382_329# vdd CMOSP w=1.53u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1069 a_n106_56# clk a_n106_9# Gnd nfet w=1.08u l=0.18u
+M1069 a_n106_56# clk a_n106_9# Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=1.6524p ps=5.22u
-M1070 a_1130_216# a_1078_220# vdd vdd pfet w=1.8u l=0.18u
+M1070 a_1130_216# a_1078_220# vdd vdd CMOSP w=1.8u l=0.18u
 +  ad=1.782p pd=5.58u as=0p ps=0u
-M1071 a_134_490# B3 a_100_489# vdd pfet w=1.44u l=0.18u
+M1071 a_134_490# B3 a_100_489# vdd CMOSP w=1.44u l=0.18u
 +  ad=0p pd=0u as=3.078p ps=10.26u
-M1072 a_663_489# P2 a_644_489# Gnd nfet w=0.99u l=0.18u
+M1072 a_663_489# P2 a_644_489# Gnd CMOSN w=0.99u l=0.18u
 +  ad=1.5147p pd=5.04u as=1.5147p ps=5.04u
-M1073 a_874_10# P0 C0 Gnd nfet w=0.54u l=0.18u
+M1073 a_874_10# P0 C0 Gnd CMOSN w=0.54u l=0.18u
 +  ad=1.2474p pd=6.48u as=0p ps=0u
-M1074 a_475_599# P3 a_419_599# vdd pfet w=1.53u l=0.18u
+M1074 a_475_599# P3 a_419_599# vdd CMOSP w=1.53u l=0.18u
 +  ad=9.0882p pd=27.18u as=0p ps=0u
-M1075 a_n210_540# B3_in vdd vdd pfet w=0.72u l=0.18u
+M1075 a_n210_540# B3_in vdd vdd CMOSP w=0.72u l=0.18u
 +  ad=1.1016p pd=4.5u as=0p ps=0u
-M1076 a_n158_540# clk vdd vdd pfet w=0.54u l=0.18u
+M1076 a_n158_540# clk vdd vdd CMOSP w=0.54u l=0.18u
 +  ad=0.5346p pd=3.06u as=0p ps=0u
-M1077 a_1130_632# clk a_1130_585# Gnd nfet w=1.08u l=0.18u
+M1077 a_1130_632# clk a_1130_585# Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=1.6524p ps=5.22u
-M1078 C4_comb a_382_489# gnd Gnd nfet w=0.99u l=0.18u
+M1078 C4_comb a_382_489# gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0.8019p pd=3.6u as=0p ps=0u
-M1079 a_134_170# A1 B1 Gnd nfet w=0.54u l=0.18u
+M1079 a_134_170# A1 B1 Gnd CMOSN w=0.54u l=0.18u
 +  ad=1.2474p pd=6.48u as=1.2636p ps=6.48u
-M1080 A0 a_n336_56# gnd Gnd nfet w=1.08u l=0.18u
+M1080 A0 a_n336_56# gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.4256p pd=6.84u as=0p ps=0u
-M1081 a_475_599# P2 a_550_599# vdd pfet w=1.53u l=0.18u
+M1081 a_475_599# P2 a_550_599# vdd CMOSP w=1.53u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1082 a_550_489# P3 gnd Gnd nfet w=0.99u l=0.18u
+M1082 a_550_489# P3 gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=1.5147p pd=5.04u as=0p ps=0u
-M1083 a_1130_329# a_1078_380# gnd Gnd nfet w=1.08u l=0.18u
+M1083 a_1130_329# a_1078_380# gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.6524p pd=5.22u as=0p ps=0u
-M1084 a_382_119# C0 a_382_9# vdd pfet w=1.53u l=0.18u
+M1084 a_382_119# C0 a_382_9# vdd CMOSP w=1.53u l=0.18u
 +  ad=4.4064p pd=14.94u as=2.3409p ps=6.12u
-M1085 a_701_489# P0 a_682_489# Gnd nfet w=0.99u l=0.18u
+M1085 a_701_489# P0 a_682_489# Gnd CMOSN w=0.99u l=0.18u
 +  ad=1.5147p pd=5.04u as=1.5147p ps=5.04u
-M1086 a_1078_540# clk vdd vdd pfet w=0.54u l=0.18u
+M1086 a_1078_540# clk vdd vdd CMOSP w=0.54u l=0.18u
 +  ad=0.5346p pd=3.06u as=0p ps=0u
-M1087 a_494_169# P0 a_475_169# Gnd nfet w=0.99u l=0.18u
+M1087 a_494_169# P0 a_475_169# Gnd CMOSN w=0.99u l=0.18u
 +  ad=1.5147p pd=5.04u as=1.5147p ps=5.04u
-M1088 a_n158_60# clk vdd vdd pfet w=0.54u l=0.18u
+M1088 a_n158_60# clk vdd vdd CMOSP w=0.54u l=0.18u
 +  ad=0.5346p pd=3.06u as=0p ps=0u
-M1089 a_874_490# a_840_489# C3 vdd pfet w=1.8u l=0.18u
+M1089 a_874_490# a_840_489# C3 vdd CMOSP w=1.8u l=0.18u
 +  ad=0p pd=0u as=3.3696p ps=11.34u
-M1090 a_1026_540# S3_comb vdd vdd pfet w=0.72u l=0.18u
+M1090 a_1026_540# S3_comb vdd vdd CMOSP w=0.72u l=0.18u
 +  ad=1.1016p pd=4.5u as=0p ps=0u
-M1091 a_n336_216# clk a_n336_169# Gnd nfet w=1.08u l=0.18u
+M1091 a_n336_216# clk a_n336_169# Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=1.6524p ps=5.22u
-M1092 a_874_10# C0 P0 Gnd nfet w=0.72u l=0.18u
+M1092 a_874_10# C0 P0 Gnd CMOSN w=0.72u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1093 a_475_599# G1 a_419_599# vdd pfet w=1.53u l=0.18u
+M1093 a_475_599# G1 a_419_599# vdd CMOSP w=1.53u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1094 C4 a_1130_632# gnd Gnd nfet w=1.08u l=0.18u
+M1094 C4 a_1130_632# gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=0.7776p pd=3.6u as=0p ps=0u
-M1095 a_n158_n36# clk vdd vdd pfet w=0.54u l=0.18u
+M1095 a_n158_n36# clk vdd vdd CMOSP w=0.54u l=0.18u
 +  ad=0.5346p pd=3.06u as=0p ps=0u
-M1096 a_n210_n36# C0_in vdd vdd pfet w=0.72u l=0.18u
+M1096 a_n210_n36# C0_in vdd vdd CMOSP w=0.72u l=0.18u
 +  ad=1.1016p pd=4.5u as=0p ps=0u
-M1097 a_1078_540# a_1026_489# a_1078_489# Gnd nfet w=1.08u l=0.18u
+M1097 a_1078_540# a_1026_489# a_1078_489# Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=1.6524p ps=5.22u
-M1098 a_134_170# B1 A1 Gnd nfet w=0.72u l=0.18u
+M1098 a_134_170# B1 A1 Gnd CMOSN w=0.72u l=0.18u
 +  ad=0p pd=0u as=1.4256p ps=6.84u
-M1099 a_n158_60# a_n210_9# a_n158_9# Gnd nfet w=1.08u l=0.18u
+M1099 a_n158_60# a_n210_9# a_n158_9# Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=0p ps=0u
-M1100 a_n336_56# a_n388_60# vdd vdd pfet w=1.8u l=0.18u
+M1100 a_n336_56# a_n388_60# vdd vdd CMOSP w=1.8u l=0.18u
 +  ad=1.782p pd=5.58u as=0p ps=0u
-M1101 a_874_330# C2 P2 Gnd nfet w=0.72u l=0.18u
+M1101 a_874_330# C2 P2 Gnd CMOSN w=0.72u l=0.18u
 +  ad=1.2474p pd=6.48u as=1.3608p ps=6.66u
-M1102 a_n210_169# B1_in gnd Gnd nfet w=1.08u l=0.18u
+M1102 a_n210_169# B1_in gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=0p ps=0u
-M1103 a_n158_169# clk gnd Gnd nfet w=1.08u l=0.18u
+M1103 a_n158_169# clk gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.6524p pd=5.22u as=0p ps=0u
-M1104 a_475_599# G0 a_550_599# vdd pfet w=1.53u l=0.18u
+M1104 a_475_599# G0 a_550_599# vdd CMOSP w=1.53u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1105 a_n336_536# a_n388_540# vdd vdd pfet w=1.8u l=0.18u
+M1105 a_n336_536# a_n388_540# vdd vdd CMOSP w=1.8u l=0.18u
 +  ad=1.782p pd=5.58u as=0p ps=0u
-M1106 a_382_489# G2 a_419_489# Gnd nfet w=0.99u l=0.18u
+M1106 a_382_489# G2 a_419_489# Gnd CMOSN w=0.99u l=0.18u
 +  ad=0p pd=0u as=1.5147p ps=5.04u
-M1107 a_1130_376# a_1078_380# vdd vdd pfet w=1.8u l=0.18u
+M1107 a_1130_376# a_1078_380# vdd vdd CMOSP w=1.8u l=0.18u
 +  ad=1.782p pd=5.58u as=0p ps=0u
-M1108 a_n106_169# a_n158_220# gnd Gnd nfet w=1.08u l=0.18u
+M1108 a_n106_169# a_n158_220# gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.6524p pd=5.22u as=0p ps=0u
-M1109 a_n388_60# a_n440_9# a_n388_9# Gnd nfet w=1.08u l=0.18u
+M1109 a_n388_60# a_n440_9# a_n388_9# Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=0p ps=0u
-M1110 a_382_169# G1 gnd Gnd nfet w=0.99u l=0.18u
+M1110 a_382_169# G1 gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1111 a_n106_9# a_n158_60# gnd Gnd nfet w=1.08u l=0.18u
+M1111 a_n106_9# a_n158_60# gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1112 vdd B3 a_20_540# vdd pfet w=1.44u l=0.18u
+M1112 vdd B3 a_20_540# vdd CMOSP w=1.44u l=0.18u
 +  ad=0p pd=0u as=2.2032p ps=5.94u
-M1113 a_874_10# C0 a_840_9# vdd pfet w=1.44u l=0.18u
+M1113 a_874_10# C0 a_840_9# vdd CMOSP w=1.44u l=0.18u
 +  ad=3.2076p pd=10.44u as=3.078p ps=10.26u
-M1114 a_134_10# A0 B0 Gnd nfet w=0.54u l=0.18u
+M1114 a_134_10# A0 B0 Gnd CMOSN w=0.54u l=0.18u
 +  ad=1.2474p pd=6.48u as=1.2636p ps=6.48u
-M1115 a_n336_9# a_n388_60# gnd Gnd nfet w=1.08u l=0.18u
+M1115 a_n336_9# a_n388_60# gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.6524p pd=5.22u as=0p ps=0u
-M1116 a_874_170# P1 C1 Gnd nfet w=0.54u l=0.18u
+M1116 a_874_170# P1 C1 Gnd CMOSN w=0.54u l=0.18u
 +  ad=0p pd=0u as=1.2879p ps=6.48u
-M1117 a_n158_n36# a_n210_n87# a_n158_n87# Gnd nfet w=1.08u l=0.18u
+M1117 a_n158_n36# a_n210_n87# a_n158_n87# Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=1.6524p ps=5.22u
-M1118 a_1130_56# a_1078_60# vdd vdd pfet w=1.8u l=0.18u
+M1118 a_1130_56# a_1078_60# vdd vdd CMOSP w=1.8u l=0.18u
 +  ad=1.782p pd=5.58u as=0p ps=0u
-M1119 a_1078_169# clk gnd Gnd nfet w=1.08u l=0.18u
+M1119 a_1078_169# clk gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1120 P1 a_134_170# gnd Gnd nfet w=0.99u l=0.18u
+M1120 P1 a_134_170# gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1121 a_1026_169# S1_comb gnd Gnd nfet w=1.08u l=0.18u
+M1121 a_1026_169# S1_comb gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=0p ps=0u
-M1122 a_1026_585# clk a_1026_636# vdd pfet w=0.72u l=0.18u
+M1122 a_1026_585# clk a_1026_636# vdd CMOSP w=0.72u l=0.18u
 +  ad=0.7128p pd=3.42u as=1.1016p ps=4.5u
-M1123 a_1130_489# a_1078_540# gnd Gnd nfet w=1.08u l=0.18u
+M1123 a_1130_489# a_1078_540# gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1124 a_382_279# G0 a_419_279# vdd pfet w=1.53u l=0.18u
+M1124 a_382_279# G0 a_419_279# vdd CMOSP w=1.53u l=0.18u
 +  ad=4.4064p pd=14.94u as=0p ps=0u
-M1125 a_100_169# A1 gnd Gnd nfet w=0.99u l=0.18u
+M1125 a_100_169# A1 gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0.9801p pd=3.96u as=0p ps=0u
-M1126 a_419_169# P1 gnd Gnd nfet w=0.99u l=0.18u
+M1126 a_419_169# P1 gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1127 S0_inv S0 gnd Gnd nfet w=0.9u l=0.18u
+M1127 S0_inv S0 gnd Gnd CMOSN w=0.9u l=0.18u
 +  ad=0.648p pd=3.24u as=0p ps=0u
-M1128 C4 a_1130_632# vdd vdd pfet w=1.89u l=0.18u
+M1128 C4 a_1130_632# vdd vdd CMOSP w=1.89u l=0.18u
 +  ad=1.3608p pd=5.22u as=0p ps=0u
-M1129 a_134_10# B0 A0 Gnd nfet w=0.72u l=0.18u
+M1129 a_134_10# B0 A0 Gnd CMOSN w=0.72u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1130 G0 a_20_60# gnd Gnd nfet w=0.99u l=0.18u
+M1130 G0 a_20_60# gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0.8019p pd=3.6u as=0p ps=0u
-M1131 a_20_220# A1 vdd vdd pfet w=1.44u l=0.18u
+M1131 a_20_220# A1 vdd vdd CMOSP w=1.44u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1132 a_134_330# A2 B2 Gnd nfet w=0.54u l=0.18u
+M1132 a_134_330# A2 B2 Gnd CMOSN w=0.54u l=0.18u
 +  ad=1.2474p pd=6.48u as=1.2636p ps=6.48u
-M1133 a_20_220# B1 a_20_169# Gnd nfet w=0.99u l=0.18u
+M1133 a_20_220# B1 a_20_169# Gnd CMOSN w=0.99u l=0.18u
 +  ad=0.9801p pd=3.96u as=1.5147p ps=5.04u
-M1134 C0 a_n106_n40# vdd vdd pfet w=1.89u l=0.18u
+M1134 C0 a_n106_n40# vdd vdd CMOSP w=1.89u l=0.18u
 +  ad=2.9808p pd=10.62u as=0p ps=0u
-M1135 S0_comb a_874_10# vdd vdd pfet w=1.89u l=0.18u
+M1135 S0_comb a_874_10# vdd vdd CMOSP w=1.89u l=0.18u
 +  ad=1.3608p pd=5.22u as=0p ps=0u
-M1136 a_874_490# C3 P3 Gnd nfet w=0.72u l=0.18u
+M1136 a_874_490# C3 P3 Gnd CMOSN w=0.72u l=0.18u
 +  ad=1.2474p pd=6.48u as=1.3608p ps=6.66u
-M1137 a_n106_216# a_n158_220# vdd vdd pfet w=1.8u l=0.18u
+M1137 a_n106_216# a_n158_220# vdd vdd CMOSP w=1.8u l=0.18u
 +  ad=1.782p pd=5.58u as=0p ps=0u
-M1138 a_494_329# P1 a_475_329# Gnd nfet w=0.99u l=0.18u
+M1138 a_494_329# P1 a_475_329# Gnd CMOSN w=0.99u l=0.18u
 +  ad=1.5147p pd=5.04u as=1.5147p ps=5.04u
-M1139 C2 a_382_169# gnd Gnd nfet w=0.99u l=0.18u
+M1139 C2 a_382_169# gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=1.2879p pd=6.48u as=0p ps=0u
-M1140 a_n336_376# clk a_n336_329# Gnd nfet w=1.08u l=0.18u
+M1140 a_n336_376# clk a_n336_329# Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=0p ps=0u
-M1141 a_1130_9# a_1078_60# gnd Gnd nfet w=1.08u l=0.18u
+M1141 a_1130_9# a_1078_60# gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.6524p pd=5.22u as=0p ps=0u
-M1142 a_134_330# B2 A2 Gnd nfet w=0.72u l=0.18u
+M1142 a_134_330# B2 A2 Gnd CMOSN w=0.72u l=0.18u
 +  ad=0p pd=0u as=1.4256p ps=6.84u
-M1143 B0 a_n106_56# gnd Gnd nfet w=1.08u l=0.18u
+M1143 B0 a_n106_56# gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1144 a_588_329# P0 a_569_329# Gnd nfet w=0.99u l=0.18u
+M1144 a_588_329# P0 a_569_329# Gnd CMOSN w=0.99u l=0.18u
 +  ad=1.5147p pd=5.04u as=1.5147p ps=5.04u
-M1145 A1 a_n336_216# gnd Gnd nfet w=1.08u l=0.18u
+M1145 A1 a_n336_216# gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1146 P1 a_134_170# vdd vdd pfet w=1.89u l=0.18u
+M1146 P1 a_134_170# vdd vdd CMOSP w=1.89u l=0.18u
 +  ad=1.3608p pd=5.22u as=0p ps=0u
-M1147 S0 a_1130_56# vdd vdd pfet w=1.89u l=0.18u
+M1147 S0 a_1130_56# vdd vdd CMOSP w=1.89u l=0.18u
 +  ad=1.3608p pd=5.22u as=0p ps=0u
-M1148 a_n210_9# B0_in gnd Gnd nfet w=1.08u l=0.18u
+M1148 a_n210_9# B0_in gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=0p ps=0u
-M1149 S1_comb a_874_170# gnd Gnd nfet w=0.99u l=0.18u
+M1149 S1_comb a_874_170# gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0.7128p pd=3.42u as=0p ps=0u
-M1150 a_n210_329# B2_in gnd Gnd nfet w=1.08u l=0.18u
+M1150 a_n210_329# B2_in gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=0p ps=0u
-M1151 a_n158_329# clk gnd Gnd nfet w=1.08u l=0.18u
+M1151 a_n158_329# clk gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1152 a_100_169# A1 vdd vdd pfet w=1.8u l=0.18u
+M1152 a_100_169# A1 vdd vdd CMOSP w=1.8u l=0.18u
 +  ad=3.078p pd=10.26u as=0p ps=0u
-M1153 a_1026_60# S0_comb vdd vdd pfet w=0.72u l=0.18u
+M1153 a_1026_60# S0_comb vdd vdd CMOSP w=0.72u l=0.18u
 +  ad=1.1016p pd=4.5u as=0p ps=0u
-M1154 a_20_9# A0 gnd Gnd nfet w=0.99u l=0.18u
+M1154 a_20_9# A0 gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=1.5147p pd=5.04u as=0p ps=0u
-M1155 a_1078_636# a_1026_585# a_1078_585# Gnd nfet w=1.08u l=0.18u
+M1155 a_1078_636# a_1026_585# a_1078_585# Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=1.6524p ps=5.22u
-M1156 a_1130_536# a_1078_540# vdd vdd pfet w=1.8u l=0.18u
+M1156 a_1130_536# a_1078_540# vdd vdd CMOSP w=1.8u l=0.18u
 +  ad=1.782p pd=5.58u as=0p ps=0u
-M1157 a_382_329# P2 a_475_439# vdd pfet w=1.53u l=0.18u
+M1157 a_382_329# P2 a_475_439# vdd CMOSP w=1.53u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1158 a_n106_329# a_n158_380# gnd Gnd nfet w=1.08u l=0.18u
+M1158 a_n106_329# a_n158_380# gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.6524p pd=5.22u as=0p ps=0u
-M1159 a_382_329# G2 gnd Gnd nfet w=0.99u l=0.18u
+M1159 a_382_329# G2 gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1160 a_n440_9# A0_in gnd Gnd nfet w=1.08u l=0.18u
+M1160 a_n440_9# A0_in gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=0p ps=0u
-M1161 a_840_9# P0 gnd Gnd nfet w=0.99u l=0.18u
+M1161 a_840_9# P0 gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0.9801p pd=3.96u as=0p ps=0u
-M1162 S1_inv S1 vdd vdd pfet w=1.8u l=0.18u
+M1162 S1_inv S1 vdd vdd CMOSP w=1.8u l=0.18u
 +  ad=1.296p pd=5.04u as=0p ps=0u
-M1163 a_20_380# A2 vdd vdd pfet w=1.44u l=0.18u
+M1163 a_20_380# A2 vdd vdd CMOSP w=1.44u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1164 a_874_330# P2 C2 Gnd nfet w=0.54u l=0.18u
+M1164 a_874_330# P2 C2 Gnd CMOSN w=0.54u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1165 a_134_490# A3 B3 Gnd nfet w=0.54u l=0.18u
+M1165 a_134_490# A3 B3 Gnd CMOSN w=0.54u l=0.18u
 +  ad=1.2474p pd=6.48u as=1.2636p ps=6.48u
-M1166 P2 a_134_330# gnd Gnd nfet w=0.99u l=0.18u
+M1166 P2 a_134_330# gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1167 a_1078_329# clk gnd Gnd nfet w=1.08u l=0.18u
+M1167 a_1078_329# clk gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1168 G1 a_20_220# gnd Gnd nfet w=0.99u l=0.18u
+M1168 G1 a_20_220# gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0.8019p pd=3.6u as=0p ps=0u
-M1169 a_100_329# A2 gnd Gnd nfet w=0.99u l=0.18u
+M1169 a_100_329# A2 gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0.9801p pd=3.96u as=0p ps=0u
-M1170 C3 a_382_329# vdd vdd pfet w=2.16u l=0.18u
+M1170 C3 a_382_329# vdd vdd CMOSP w=2.16u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1171 a_1026_329# S2_comb gnd Gnd nfet w=1.08u l=0.18u
+M1171 a_1026_329# S2_comb gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=0p ps=0u
-M1172 a_n388_220# a_n440_169# a_n388_169# Gnd nfet w=1.08u l=0.18u
+M1172 a_n388_220# a_n440_169# a_n388_169# Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=1.6524p ps=5.22u
-M1173 a_382_439# G1 a_419_439# vdd pfet w=1.53u l=0.18u
+M1173 a_382_439# G1 a_419_439# vdd CMOSP w=1.53u l=0.18u
 +  ad=4.4064p pd=14.94u as=0p ps=0u
-M1174 a_n106_376# a_n158_380# vdd vdd pfet w=1.8u l=0.18u
+M1174 a_n106_376# a_n158_380# vdd vdd CMOSP w=1.8u l=0.18u
 +  ad=1.782p pd=5.58u as=0p ps=0u
-M1175 P0 a_134_10# vdd vdd pfet w=1.89u l=0.18u
+M1175 P0 a_134_10# vdd vdd CMOSP w=1.89u l=0.18u
 +  ad=1.3608p pd=5.22u as=0p ps=0u
-M1176 a_550_599# P2 a_382_489# vdd pfet w=1.53u l=0.18u
+M1176 a_550_599# P2 a_382_489# vdd CMOSP w=1.53u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1177 a_494_489# P2 a_475_489# Gnd nfet w=0.99u l=0.18u
+M1177 a_494_489# P2 a_475_489# Gnd CMOSN w=0.99u l=0.18u
 +  ad=1.5147p pd=5.04u as=1.5147p ps=5.04u
-M1178 a_419_329# P2 gnd Gnd nfet w=0.99u l=0.18u
+M1178 a_419_329# P2 gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1179 a_n210_169# clk a_n210_220# vdd pfet w=0.72u l=0.18u
+M1179 a_n210_169# clk a_n210_220# vdd CMOSP w=0.72u l=0.18u
 +  ad=0.7128p pd=3.42u as=1.1016p ps=4.5u
-M1180 a_382_119# G0 vdd vdd pfet w=1.53u l=0.18u
+M1180 a_382_119# G0 vdd vdd CMOSP w=1.53u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1181 a_n336_536# clk a_n336_489# Gnd nfet w=1.08u l=0.18u
+M1181 a_n336_536# clk a_n336_489# Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=0p ps=0u
-M1182 C4_inv C4 gnd Gnd nfet w=0.9u l=0.18u
+M1182 C4_inv C4 gnd Gnd CMOSN w=0.9u l=0.18u
 +  ad=0.648p pd=3.24u as=0p ps=0u
-M1183 a_644_489# P3 gnd Gnd nfet w=0.99u l=0.18u
+M1183 a_644_489# P3 gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1184 a_1078_60# clk vdd vdd pfet w=0.54u l=0.18u
+M1184 a_1078_60# clk vdd vdd CMOSP w=0.54u l=0.18u
 +  ad=0.5346p pd=3.06u as=0p ps=0u
-M1185 C1 a_382_9# gnd Gnd nfet w=0.99u l=0.18u
+M1185 C1 a_382_9# gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1186 a_840_169# P1 gnd Gnd nfet w=0.99u l=0.18u
+M1186 a_840_169# P1 gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0.9801p pd=3.96u as=0p ps=0u
-M1187 a_1130_585# a_1078_636# gnd Gnd nfet w=1.08u l=0.18u
+M1187 a_1130_585# a_1078_636# gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1188 a_n440_220# A1_in vdd vdd pfet w=0.72u l=0.18u
+M1188 a_n440_220# A1_in vdd vdd CMOSP w=0.72u l=0.18u
 +  ad=1.1016p pd=4.5u as=0p ps=0u
-M1189 a_n388_220# clk vdd vdd pfet w=0.54u l=0.18u
+M1189 a_n388_220# clk vdd vdd CMOSP w=0.54u l=0.18u
 +  ad=0.5346p pd=3.06u as=0p ps=0u
-M1190 a_n210_60# B0_in vdd vdd pfet w=0.72u l=0.18u
+M1190 a_n210_60# B0_in vdd vdd CMOSP w=0.72u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1191 S1_comb a_874_170# vdd vdd pfet w=1.89u l=0.18u
+M1191 S1_comb a_874_170# vdd vdd CMOSP w=1.89u l=0.18u
 +  ad=1.3608p pd=5.22u as=0p ps=0u
-M1192 a_134_490# B3 A3 Gnd nfet w=0.72u l=0.18u
+M1192 a_134_490# B3 A3 Gnd CMOSN w=0.72u l=0.18u
 +  ad=0p pd=0u as=1.4256p ps=6.84u
-M1193 a_588_489# P1 a_569_489# Gnd nfet w=0.99u l=0.18u
+M1193 a_588_489# P1 a_569_489# Gnd CMOSN w=0.99u l=0.18u
 +  ad=0p pd=0u as=1.5147p ps=5.04u
-M1194 A1 a_n336_216# vdd vdd pfet w=1.89u l=0.18u
+M1194 A1 a_n336_216# vdd vdd CMOSP w=1.89u l=0.18u
 +  ad=1.3608p pd=5.22u as=0p ps=0u
-M1195 a_n210_489# B3_in gnd Gnd nfet w=1.08u l=0.18u
+M1195 a_n210_489# B3_in gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=0p ps=0u
-M1196 a_n158_489# clk gnd Gnd nfet w=1.08u l=0.18u
+M1196 a_n158_489# clk gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1197 a_20_380# B2 a_20_329# Gnd nfet w=0.99u l=0.18u
+M1197 a_20_380# B2 a_20_329# Gnd CMOSN w=0.99u l=0.18u
 +  ad=0.9801p pd=3.96u as=1.5147p ps=5.04u
-M1198 P2 a_134_330# vdd vdd pfet w=1.89u l=0.18u
+M1198 P2 a_134_330# vdd vdd CMOSP w=1.89u l=0.18u
 +  ad=1.3608p pd=5.22u as=0p ps=0u
-M1199 C1 a_382_9# vdd vdd pfet w=2.16u l=0.18u
+M1199 C1 a_382_9# vdd vdd CMOSP w=2.16u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1200 a_n106_489# a_n158_540# gnd Gnd nfet w=1.08u l=0.18u
+M1200 a_n106_489# a_n158_540# gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1201 a_100_329# A2 vdd vdd pfet w=1.8u l=0.18u
+M1201 a_100_329# A2 vdd vdd CMOSP w=1.8u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1202 S0 a_1130_56# gnd Gnd nfet w=1.08u l=0.18u
+M1202 S0 a_1130_56# gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=0.7776p pd=3.6u as=0p ps=0u
-M1203 a_382_9# C0 a_419_9# Gnd nfet w=0.99u l=0.18u
+M1203 a_382_9# C0 a_419_9# Gnd CMOSN w=0.99u l=0.18u
 +  ad=1.9602p pd=7.92u as=0p ps=0u
-M1204 a_550_599# P3 a_475_599# vdd pfet w=1.53u l=0.18u
+M1204 a_550_599# P3 a_475_599# vdd CMOSP w=1.53u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1205 a_382_489# G3 gnd Gnd nfet w=0.99u l=0.18u
+M1205 a_382_489# G3 gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1206 a_550_599# P0 a_382_489# vdd pfet w=1.53u l=0.18u
+M1206 a_550_599# P0 a_382_489# vdd CMOSP w=1.53u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1207 a_419_279# P0 a_382_169# vdd pfet w=1.53u l=0.18u
+M1207 a_419_279# P0 a_382_169# vdd CMOSP w=1.53u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1208 a_382_9# P0 a_382_119# vdd pfet w=1.53u l=0.18u
+M1208 a_382_9# P0 a_382_119# vdd CMOSP w=1.53u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1209 S2_inv S2 vdd vdd pfet w=1.8u l=0.18u
+M1209 S2_inv S2 vdd vdd CMOSP w=1.8u l=0.18u
 +  ad=1.296p pd=5.04u as=0p ps=0u
-M1210 a_475_169# P1 gnd Gnd nfet w=0.99u l=0.18u
+M1210 a_475_169# P1 gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1211 a_874_490# P3 C3 Gnd nfet w=0.54u l=0.18u
+M1211 a_874_490# P3 C3 Gnd CMOSN w=0.54u l=0.18u
 +  ad=0p pd=0u as=1.2879p ps=6.48u
-M1212 S2_comb a_874_330# gnd Gnd nfet w=0.99u l=0.18u
+M1212 S2_comb a_874_330# gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0.7128p pd=3.42u as=0p ps=0u
-M1213 A2 a_n336_376# gnd Gnd nfet w=1.08u l=0.18u
+M1213 A2 a_n336_376# gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1214 G1 a_20_220# vdd vdd pfet w=1.89u l=0.18u
+M1214 G1 a_20_220# vdd vdd CMOSP w=1.89u l=0.18u
 +  ad=1.5309p pd=5.4u as=0p ps=0u
-M1215 P3 a_134_490# gnd Gnd nfet w=0.99u l=0.18u
+M1215 P3 a_134_490# gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1216 a_1078_489# clk gnd Gnd nfet w=1.08u l=0.18u
+M1216 a_1078_489# clk gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1217 a_100_489# A3 gnd Gnd nfet w=0.99u l=0.18u
+M1217 a_100_489# A3 gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0.9801p pd=3.96u as=0p ps=0u
-M1218 a_1026_489# S3_comb gnd Gnd nfet w=1.08u l=0.18u
+M1218 a_1026_489# S3_comb gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=0p ps=0u
-M1219 a_382_599# G2 a_419_599# vdd pfet w=1.53u l=0.18u
+M1219 a_382_599# G2 a_419_599# vdd CMOSP w=1.53u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1220 a_n210_329# clk a_n210_380# vdd pfet w=0.72u l=0.18u
+M1220 a_n210_329# clk a_n210_380# vdd CMOSP w=0.72u l=0.18u
 +  ad=0.7128p pd=3.42u as=0p ps=0u
-M1221 a_419_489# P3 gnd Gnd nfet w=0.99u l=0.18u
+M1221 a_419_489# P3 gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1222 a_382_279# G1 vdd vdd pfet w=1.53u l=0.18u
+M1222 a_382_279# G1 vdd vdd CMOSP w=1.53u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1223 a_840_169# P1 vdd vdd pfet w=1.8u l=0.18u
+M1223 a_840_169# P1 vdd vdd CMOSP w=1.8u l=0.18u
 +  ad=3.078p pd=10.26u as=0p ps=0u
-M1224 a_n106_56# a_n158_60# vdd vdd pfet w=1.8u l=0.18u
+M1224 a_n106_56# a_n158_60# vdd vdd CMOSP w=1.8u l=0.18u
 +  ad=1.782p pd=5.58u as=0p ps=0u
-M1225 a_1026_169# clk a_1026_220# vdd pfet w=0.72u l=0.18u
+M1225 a_1026_169# clk a_1026_220# vdd CMOSP w=0.72u l=0.18u
 +  ad=0.7128p pd=3.42u as=0p ps=0u
-M1226 a_1078_9# clk gnd Gnd nfet w=1.08u l=0.18u
+M1226 a_1078_9# clk gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1227 a_20_540# A3 vdd vdd pfet w=1.44u l=0.18u
+M1227 a_20_540# A3 vdd vdd CMOSP w=1.44u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1228 a_1130_632# a_1078_636# vdd vdd pfet w=1.8u l=0.18u
+M1228 a_1130_632# a_1078_636# vdd vdd CMOSP w=1.8u l=0.18u
 +  ad=1.782p pd=5.58u as=0p ps=0u
-M1229 a_382_489# C0 a_701_489# Gnd nfet w=0.99u l=0.18u
+M1229 a_382_489# C0 a_701_489# Gnd CMOSN w=0.99u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1230 a_n440_380# A2_in vdd vdd pfet w=0.72u l=0.18u
+M1230 a_n440_380# A2_in vdd vdd CMOSP w=0.72u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1231 a_n388_380# clk vdd vdd pfet w=0.54u l=0.18u
+M1231 a_n388_380# clk vdd vdd CMOSP w=0.54u l=0.18u
 +  ad=0.5346p pd=3.06u as=0p ps=0u
-M1232 B1 a_n106_216# gnd Gnd nfet w=1.08u l=0.18u
+M1232 B1 a_n106_216# gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1233 a_382_169# C0 a_494_169# Gnd nfet w=0.99u l=0.18u
+M1233 a_382_169# C0 a_494_169# Gnd CMOSN w=0.99u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1234 G2 a_20_380# gnd Gnd nfet w=0.99u l=0.18u
+M1234 G2 a_20_380# gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0.8019p pd=3.6u as=0p ps=0u
-M1235 S2_comb a_874_330# vdd vdd pfet w=1.89u l=0.18u
+M1235 S2_comb a_874_330# vdd vdd CMOSP w=1.89u l=0.18u
 +  ad=1.3608p pd=5.22u as=0p ps=0u
-M1236 a_20_540# B3 a_20_489# Gnd nfet w=0.99u l=0.18u
+M1236 a_20_540# B3 a_20_489# Gnd CMOSN w=0.99u l=0.18u
 +  ad=0.9801p pd=3.96u as=0p ps=0u
-M1237 A2 a_n336_376# vdd vdd pfet w=1.89u l=0.18u
+M1237 A2 a_n336_376# vdd vdd CMOSP w=1.89u l=0.18u
 +  ad=1.3608p pd=5.22u as=0p ps=0u
-M1238 a_n388_380# a_n440_329# a_n388_329# Gnd nfet w=1.08u l=0.18u
+M1238 a_n388_380# a_n440_329# a_n388_329# Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=0p ps=0u
-M1239 a_n106_536# a_n158_540# vdd vdd pfet w=1.8u l=0.18u
+M1239 a_n106_536# a_n158_540# vdd vdd CMOSP w=1.8u l=0.18u
 +  ad=1.782p pd=5.58u as=0p ps=0u
-M1240 a_1078_636# clk vdd vdd pfet w=0.54u l=0.18u
+M1240 a_1078_636# clk vdd vdd CMOSP w=0.54u l=0.18u
 +  ad=0.5346p pd=3.06u as=0p ps=0u
-M1241 a_20_60# A0 vdd vdd pfet w=1.44u l=0.18u
+M1241 a_20_60# A0 vdd vdd CMOSP w=1.44u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1242 a_1026_636# C4_comb vdd vdd pfet w=0.72u l=0.18u
+M1242 a_1026_636# C4_comb vdd vdd CMOSP w=0.72u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1243 a_419_279# P1 a_382_279# vdd pfet w=1.53u l=0.18u
+M1243 a_419_279# P1 a_382_279# vdd CMOSP w=1.53u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1244 a_840_329# P2 gnd Gnd nfet w=0.99u l=0.18u
+M1244 a_840_329# P2 gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0.9801p pd=3.96u as=0p ps=0u
-M1245 G0 a_20_60# vdd vdd pfet w=1.89u l=0.18u
+M1245 G0 a_20_60# vdd vdd CMOSP w=1.89u l=0.18u
 +  ad=1.5309p pd=5.4u as=0p ps=0u
-M1246 a_n106_216# clk a_n106_169# Gnd nfet w=1.08u l=0.18u
+M1246 a_n106_216# clk a_n106_169# Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=0p ps=0u
-M1247 S3_comb a_874_490# gnd Gnd nfet w=0.99u l=0.18u
+M1247 S3_comb a_874_490# gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0.7128p pd=3.42u as=0p ps=0u
-M1248 G2 a_20_380# vdd vdd pfet w=1.89u l=0.18u
+M1248 G2 a_20_380# vdd vdd CMOSP w=1.89u l=0.18u
 +  ad=1.5309p pd=5.4u as=0p ps=0u
-M1249 A3 a_n336_536# gnd Gnd nfet w=1.08u l=0.18u
+M1249 A3 a_n336_536# gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1250 P3 a_134_490# vdd vdd pfet w=1.89u l=0.18u
+M1250 P3 a_134_490# vdd vdd CMOSP w=1.89u l=0.18u
 +  ad=1.3608p pd=5.22u as=0p ps=0u
-M1251 a_100_489# A3 vdd vdd pfet w=1.8u l=0.18u
+M1251 a_100_489# A3 vdd vdd CMOSP w=1.8u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1252 a_n158_n87# clk gnd Gnd nfet w=1.08u l=0.18u
+M1252 a_n158_n87# clk gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1253 a_n210_n87# C0_in gnd Gnd nfet w=1.08u l=0.18u
+M1253 a_n210_n87# C0_in gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=0p ps=0u
-M1254 a_1130_216# clk a_1130_169# Gnd nfet w=1.08u l=0.18u
+M1254 a_1130_216# clk a_1130_169# Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=0p ps=0u
-M1255 a_419_439# P1 a_475_439# vdd pfet w=1.53u l=0.18u
+M1255 a_419_439# P1 a_475_439# vdd CMOSP w=1.53u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1256 a_20_169# A1 gnd Gnd nfet w=0.99u l=0.18u
+M1256 a_20_169# A1 gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1257 a_n106_n87# a_n158_n36# gnd Gnd nfet w=1.08u l=0.18u
+M1257 a_n106_n87# a_n158_n36# gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1258 a_475_329# P2 gnd Gnd nfet w=0.99u l=0.18u
+M1258 a_475_329# P2 gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1259 S3_inv S3 vdd vdd pfet w=1.8u l=0.18u
+M1259 S3_inv S3 vdd vdd CMOSP w=1.8u l=0.18u
 +  ad=1.296p pd=5.04u as=0p ps=0u
-M1260 a_840_329# P2 vdd vdd pfet w=1.8u l=0.18u
+M1260 a_840_329# P2 vdd vdd CMOSP w=1.8u l=0.18u
 +  ad=3.078p pd=10.26u as=0p ps=0u
-M1261 a_1026_329# clk a_1026_380# vdd pfet w=0.72u l=0.18u
+M1261 a_1026_329# clk a_1026_380# vdd CMOSP w=0.72u l=0.18u
 +  ad=0.7128p pd=3.42u as=0p ps=0u
-M1262 B1 a_n106_216# vdd vdd pfet w=1.89u l=0.18u
+M1262 B1 a_n106_216# vdd vdd CMOSP w=1.89u l=0.18u
 +  ad=2.9808p pd=10.62u as=0p ps=0u
-M1263 a_874_170# C1 a_840_169# vdd pfet w=1.44u l=0.18u
+M1263 a_874_170# C1 a_840_169# vdd CMOSP w=1.44u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1264 a_1026_9# clk a_1026_60# vdd pfet w=0.72u l=0.18u
+M1264 a_1026_9# clk a_1026_60# vdd CMOSP w=0.72u l=0.18u
 +  ad=0.7128p pd=3.42u as=0p ps=0u
-M1265 a_n388_540# a_n440_489# a_n388_489# Gnd nfet w=1.08u l=0.18u
+M1265 a_n388_540# a_n440_489# a_n388_489# Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=0p ps=0u
-M1266 G3 a_20_540# gnd Gnd nfet w=0.99u l=0.18u
+M1266 G3 a_20_540# gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0.8019p pd=3.6u as=0p ps=0u
-M1267 a_382_329# P0 a_475_439# vdd pfet w=1.53u l=0.18u
+M1267 a_382_329# P0 a_475_439# vdd CMOSP w=1.53u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1268 a_569_329# P1 a_550_329# Gnd nfet w=0.99u l=0.18u
+M1268 a_569_329# P1 a_550_329# Gnd CMOSN w=0.99u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1269 a_n210_489# clk a_n210_540# vdd pfet w=0.72u l=0.18u
+M1269 a_n210_489# clk a_n210_540# vdd CMOSP w=0.72u l=0.18u
 +  ad=0.7128p pd=3.42u as=0p ps=0u
-M1270 a_382_439# G2 vdd vdd pfet w=1.53u l=0.18u
+M1270 a_382_439# G2 vdd vdd CMOSP w=1.53u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1271 a_874_10# a_840_9# C0 vdd pfet w=1.8u l=0.18u
+M1271 a_874_10# a_840_9# C0 vdd CMOSP w=1.8u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1272 S1 a_1130_216# gnd Gnd nfet w=1.08u l=0.18u
+M1272 S1 a_1130_216# gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=0.7776p pd=3.6u as=0p ps=0u
-M1273 a_1078_585# clk gnd Gnd nfet w=1.08u l=0.18u
+M1273 a_1078_585# clk gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1274 a_1026_585# C4_comb gnd Gnd nfet w=1.08u l=0.18u
+M1274 a_1026_585# C4_comb gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=0p ps=0u
-M1275 a_840_489# P3 gnd Gnd nfet w=0.99u l=0.18u
+M1275 a_840_489# P3 gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0.9801p pd=3.96u as=0p ps=0u
-M1276 a_n440_540# A3_in vdd vdd pfet w=0.72u l=0.18u
+M1276 a_n440_540# A3_in vdd vdd CMOSP w=0.72u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1277 a_n388_540# clk vdd vdd pfet w=0.54u l=0.18u
+M1277 a_n388_540# clk vdd vdd CMOSP w=0.54u l=0.18u
 +  ad=0.5346p pd=3.06u as=0p ps=0u
-M1278 B2 a_n106_376# gnd Gnd nfet w=1.08u l=0.18u
+M1278 B2 a_n106_376# gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1279 a_382_329# G0 a_494_329# Gnd nfet w=0.99u l=0.18u
+M1279 a_382_329# G0 a_494_329# Gnd CMOSN w=0.99u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1280 a_1130_56# clk a_1130_9# Gnd nfet w=1.08u l=0.18u
+M1280 a_1130_56# clk a_1130_9# Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=0p ps=0u
-M1281 A3 a_n336_536# vdd vdd pfet w=1.89u l=0.18u
+M1281 A3 a_n336_536# vdd vdd CMOSP w=1.89u l=0.18u
 +  ad=1.3608p pd=5.22u as=0p ps=0u
-M1282 S3_comb a_874_490# vdd vdd pfet w=1.89u l=0.18u
+M1282 S3_comb a_874_490# vdd vdd CMOSP w=1.89u l=0.18u
 +  ad=1.3608p pd=5.22u as=0p ps=0u
-M1283 a_1026_9# S0_comb gnd Gnd nfet w=1.08u l=0.18u
+M1283 a_1026_9# S0_comb gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=0p ps=0u
-M1284 S1_inv S1 gnd Gnd nfet w=0.9u l=0.18u
+M1284 S1_inv S1 gnd Gnd CMOSN w=0.9u l=0.18u
 +  ad=0.648p pd=3.24u as=0p ps=0u
-M1285 a_20_60# B0 a_20_9# Gnd nfet w=0.99u l=0.18u
+M1285 a_20_60# B0 a_20_9# Gnd CMOSN w=0.99u l=0.18u
 +  ad=0.9801p pd=3.96u as=0p ps=0u
-M1286 a_682_489# P1 a_663_489# Gnd nfet w=0.99u l=0.18u
+M1286 a_682_489# P1 a_663_489# Gnd CMOSN w=0.99u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1287 a_382_329# C0 a_588_329# Gnd nfet w=0.99u l=0.18u
+M1287 a_382_329# C0 a_588_329# Gnd CMOSN w=0.99u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1288 a_419_599# P2 a_475_599# vdd pfet w=1.53u l=0.18u
+M1288 a_419_599# P2 a_475_599# vdd CMOSP w=1.53u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1289 a_419_439# P2 a_382_439# vdd pfet w=1.53u l=0.18u
+M1289 a_419_439# P2 a_382_439# vdd CMOSP w=1.53u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1290 a_n210_n87# clk a_n210_n36# vdd pfet w=0.72u l=0.18u
+M1290 a_n210_n87# clk a_n210_n36# vdd CMOSP w=0.72u l=0.18u
 +  ad=0.7128p pd=3.42u as=0p ps=0u
-M1291 a_382_489# P3 a_550_599# vdd pfet w=1.53u l=0.18u
+M1291 a_382_489# P3 a_550_599# vdd CMOSP w=1.53u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1292 C4_comb a_382_489# vdd vdd pfet w=2.16u l=0.18u
+M1292 C4_comb a_382_489# vdd vdd CMOSP w=2.16u l=0.18u
 +  ad=1.7496p pd=5.94u as=0p ps=0u
-M1293 a_475_489# P3 gnd Gnd nfet w=0.99u l=0.18u
+M1293 a_475_489# P3 gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1294 C3 a_382_329# gnd Gnd nfet w=0.99u l=0.18u
+M1294 C3 a_382_329# gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1295 a_n440_9# clk a_n440_60# vdd pfet w=0.72u l=0.18u
+M1295 a_n440_9# clk a_n440_60# vdd CMOSP w=0.72u l=0.18u
 +  ad=0.7128p pd=3.42u as=0p ps=0u
-M1296 B2 a_n106_376# vdd vdd pfet w=1.89u l=0.18u
+M1296 B2 a_n106_376# vdd vdd CMOSP w=1.89u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1297 a_n106_376# clk a_n106_329# Gnd nfet w=1.08u l=0.18u
+M1297 a_n106_376# clk a_n106_329# Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=0p ps=0u
-M1298 a_100_9# A0 gnd Gnd nfet w=0.99u l=0.18u
+M1298 a_100_9# A0 gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0.9801p pd=3.96u as=0p ps=0u
-M1299 G3 a_20_540# vdd vdd pfet w=1.89u l=0.18u
+M1299 G3 a_20_540# vdd vdd CMOSP w=1.89u l=0.18u
 +  ad=1.5309p pd=5.4u as=0p ps=0u
-M1300 a_874_330# C2 a_840_329# vdd pfet w=1.44u l=0.18u
+M1300 a_874_330# C2 a_840_329# vdd CMOSP w=1.44u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1301 a_134_170# a_100_169# B1 vdd pfet w=1.8u l=0.18u
+M1301 a_134_170# a_100_169# B1 vdd CMOSP w=1.8u l=0.18u
 +  ad=3.2076p pd=10.44u as=0p ps=0u
-M1302 a_n388_60# clk vdd vdd pfet w=0.54u l=0.18u
+M1302 a_n388_60# clk vdd vdd CMOSP w=0.54u l=0.18u
 +  ad=0.5346p pd=3.06u as=0p ps=0u
-M1303 a_550_599# P1 a_475_599# vdd pfet w=1.53u l=0.18u
+M1303 a_550_599# P1 a_475_599# vdd CMOSP w=1.53u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1304 a_n440_169# clk a_n440_220# vdd pfet w=0.72u l=0.18u
+M1304 a_n440_169# clk a_n440_220# vdd CMOSP w=0.72u l=0.18u
 +  ad=0.7128p pd=3.42u as=0p ps=0u
-M1305 a_n158_220# a_n210_169# a_n158_169# Gnd nfet w=1.08u l=0.18u
+M1305 a_n158_220# a_n210_169# a_n158_169# Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=0p ps=0u
-M1306 a_840_9# P0 vdd vdd pfet w=1.8u l=0.18u
+M1306 a_840_9# P0 vdd vdd CMOSP w=1.8u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1307 a_569_489# P2 a_550_489# Gnd nfet w=0.99u l=0.18u
+M1307 a_569_489# P2 a_550_489# Gnd CMOSN w=0.99u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1308 a_1130_376# clk a_1130_329# Gnd nfet w=1.08u l=0.18u
+M1308 a_1130_376# clk a_1130_329# Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=0p ps=0u
-M1309 a_20_329# A2 gnd Gnd nfet w=0.99u l=0.18u
+M1309 a_20_329# A2 gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1310 a_n440_169# A1_in gnd Gnd nfet w=1.08u l=0.18u
+M1310 a_n440_169# A1_in gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=0p ps=0u
-M1311 a_n388_169# clk gnd Gnd nfet w=1.08u l=0.18u
+M1311 a_n388_169# clk gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1312 A0 a_n336_56# vdd vdd pfet w=1.89u l=0.18u
+M1312 A0 a_n336_56# vdd vdd CMOSP w=1.89u l=0.18u
 +  ad=1.3608p pd=5.22u as=0p ps=0u
-M1313 S1 a_1130_216# vdd vdd pfet w=1.89u l=0.18u
+M1313 S1 a_1130_216# vdd vdd CMOSP w=1.89u l=0.18u
 +  ad=1.3608p pd=5.22u as=0p ps=0u
-M1314 a_382_599# G3 vdd vdd pfet w=1.53u l=0.18u
+M1314 a_382_599# G3 vdd vdd CMOSP w=1.53u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1315 a_n336_169# a_n388_220# gnd Gnd nfet w=1.08u l=0.18u
+M1315 a_n336_169# a_n388_220# gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1316 a_134_170# B1 a_100_169# vdd pfet w=1.44u l=0.18u
+M1316 a_134_170# B1 a_100_169# vdd CMOSP w=1.44u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1317 a_134_10# a_100_9# B0 vdd pfet w=1.8u l=0.18u
+M1317 a_134_10# a_100_9# B0 vdd CMOSP w=1.8u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1318 a_840_489# P3 vdd vdd pfet w=1.8u l=0.18u
+M1318 a_840_489# P3 vdd vdd CMOSP w=1.8u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1319 a_1026_489# clk a_1026_540# vdd pfet w=0.72u l=0.18u
+M1319 a_1026_489# clk a_1026_540# vdd CMOSP w=0.72u l=0.18u
 +  ad=0.7128p pd=3.42u as=0p ps=0u
-M1320 a_382_169# P1 a_419_279# vdd pfet w=1.53u l=0.18u
+M1320 a_382_169# P1 a_419_279# vdd CMOSP w=1.53u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1321 B3 a_n106_536# gnd Gnd nfet w=1.08u l=0.18u
+M1321 B3 a_n106_536# gnd Gnd CMOSN w=1.08u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1322 a_382_489# G1 a_494_489# Gnd nfet w=0.99u l=0.18u
+M1322 a_382_489# G1 a_494_489# Gnd CMOSN w=0.99u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1323 a_n210_220# B1_in vdd vdd pfet w=0.72u l=0.18u
+M1323 a_n210_220# B1_in vdd vdd CMOSP w=0.72u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1324 a_n158_220# clk vdd vdd pfet w=0.54u l=0.18u
+M1324 a_n158_220# clk vdd vdd CMOSP w=0.54u l=0.18u
 +  ad=0.5346p pd=3.06u as=0p ps=0u
-M1325 a_382_9# G0 gnd Gnd nfet w=0.99u l=0.18u
+M1325 a_382_9# G0 gnd Gnd CMOSN w=0.99u l=0.18u
 +  ad=0p pd=0u as=0p ps=0u
-M1326 a_n336_56# clk a_n336_9# Gnd nfet w=1.08u l=0.18u
+M1326 a_n336_56# clk a_n336_9# Gnd CMOSN w=1.08u l=0.18u
 +  ad=1.0692p pd=4.14u as=0p ps=0u
-M1327 C4_inv C4 vdd vdd pfet w=1.8u l=0.18u
+M1327 C4_inv C4 vdd vdd CMOSP w=1.8u l=0.18u
 +  ad=1.296p pd=5.04u as=0p ps=0u
-C0 a_n210_329# vdd 0.04fF
-C1 a_100_329# vdd 0.25fF
-C2 a_1026_489# clk 0.32fF
-C3 a_n158_540# gnd 0.05fF
-C4 gnd a_n106_n40# 0.05fF
-C5 a_1130_376# vdd 0.14fF
-C6 A2 clk 0.10fF
-C7 a_382_169# vdd 0.27fF
-C8 gnd a_874_490# 0.10fF
-C9 G1 a_419_439# 0.06fF
-C10 G0 a_382_329# 0.10fF
-C11 a_n440_169# vdd 0.04fF
-C12 gnd a_1078_636# 0.05fF
-C13 B1 vdd 0.42fF
-C14 a_134_170# vdd 0.22fF
-C15 a_1026_329# clk 0.32fF
-C16 P2 a_840_329# 0.44fF
-C17 gnd a_n440_329# 0.05fF
-C18 S1_inv vdd 0.07fF
-C19 a_n158_220# clk 0.23fF
-C20 gnd B2 0.19fF
-C21 vdd a_1130_632# 0.14fF
-C22 A0_in vdd 0.20fF
-C23 gnd a_134_330# 0.10fF
-C24 G0 a_382_169# 0.10fF
-C25 G2 vdd 0.33fF
-C26 a_1078_220# clk 0.23fF
-C27 a_382_599# vdd 0.77fF
-C28 S0_comb vdd 0.44fF
-C29 a_n388_380# a_n336_376# 0.04fF
-C30 a_n388_60# a_n336_56# 0.04fF
-C31 a_n440_9# clk 0.32fF
-C32 a_n210_489# vdd 0.04fF
-C33 gnd A1 0.30fF
-C34 gnd a_20_220# 0.10fF
-C35 P3 a_382_489# 0.13fF
-C36 A2 a_100_329# 0.52fF
-C37 C0 a_382_489# 0.97fF
-C38 G3 P3 2.21fF
-C39 A0 a_100_9# 0.52fF
-C40 a_1130_56# clk 0.14fF
-C41 gnd S1_comb 0.15fF
-C42 B2 a_134_330# 0.14fF
-C43 A3 clk 0.10fF
-C44 P3 P0 0.23fF
-C45 P2 P1 0.35fF
-C46 G2 G0 0.32fF
-C47 G3 C0 0.21fF
-C48 B0 a_134_10# 0.14fF
-C49 a_n158_n36# clk 0.23fF
-C50 S3_comb vdd 0.44fF
-C51 gnd C4_comb 0.15fF
-C52 G1 a_475_599# 0.06fF
-C53 P0 C0 8.88fF
-C54 P2 a_550_599# 0.06fF
-C55 C2 a_874_330# 0.14fF
-C56 C0 a_874_10# 0.14fF
-C57 gnd a_n210_9# 0.05fF
-C58 a_n336_376# vdd 0.14fF
-C59 P2 gnd 0.52fF
-C60 gnd a_100_9# 0.05fF
-C61 B2_in vdd 0.20fF
-C62 gnd a_1078_60# 0.05fF
-C63 a_1130_536# clk 0.14fF
-C64 a_n440_489# gnd 0.05fF
-C65 A3 a_20_540# 0.09fF
-C66 a_874_330# vdd 0.22fF
-C67 A3 a_134_490# 0.24fF
-C68 B3 gnd 0.19fF
-C69 a_382_169# a_419_279# 0.10fF
-C70 S2_comb vdd 0.44fF
-C71 gnd a_100_489# 0.05fF
-C72 a_n210_329# clk 0.32fF
-C73 G1 a_382_329# 0.10fF
-C74 gnd a_840_489# 0.05fF
-C75 A1_in vdd 0.20fF
-C76 G2 A2 0.10fF
-C77 A1 a_20_220# 0.09fF
-C78 gnd a_1078_540# 0.05fF
-C79 G2 a_20_380# 0.02fF
-C80 a_840_489# a_874_490# 0.21fF
-C81 a_1130_376# clk 0.14fF
-C82 a_1026_169# vdd 0.04fF
-C83 a_n440_169# clk 0.32fF
-C84 a_n388_60# vdd 0.38fF
-C85 G1 a_382_169# 0.10fF
-C86 vdd a_382_489# 0.38fF
-C87 a_n106_56# vdd 0.14fF
-C88 G3 vdd 0.25fF
-C89 G1 B1 0.11fF
-C90 gnd a_1078_380# 0.05fF
-C91 P0 vdd 1.01fF
-C92 a_874_10# vdd 0.22fF
-C93 a_n336_536# vdd 0.14fF
-C94 a_1130_632# clk 0.14fF
-C95 S0 vdd 0.14fF
-C96 A0_in clk 0.05fF
-C97 C0 C1 0.10fF
-C98 B3_in vdd 0.20fF
-C99 a_n158_380# a_n106_376# 0.04fF
-C100 gnd a_n210_169# 0.05fF
-C101 a_n158_60# a_n106_56# 0.04fF
-C102 C4_inv vdd 0.07fF
-C103 gnd a_100_169# 0.05fF
-C104 C0 a_382_9# 0.41fF
-C105 S0_comb clk 0.20fF
-C106 G2 G1 0.32fF
-C107 P3 P1 0.23fF
-C108 G3 G0 0.21fF
-C109 gnd S1 0.05fF
-C110 a_n210_489# clk 0.32fF
-C111 G0 P0 7.44fF
-C112 P1 C0 0.45fF
-C113 gnd a_n336_56# 0.05fF
-C114 a_840_329# C2 0.49fF
-C115 P0 a_840_9# 0.44fF
-C116 S3 vdd 0.14fF
-C117 a_840_9# a_874_10# 0.21fF
-C118 a_475_439# vdd 1.32fF
-C119 a_n388_540# a_n336_536# 0.04fF
-C120 P3 gnd 0.42fF
-C121 a_n158_380# vdd 0.38fF
-C122 C0 gnd 0.68fF
-C123 S3_comb clk 0.20fF
-C124 P3 a_874_490# 0.24fF
-C125 gnd S0_inv 0.04fF
-C126 a_840_329# vdd 0.25fF
-C127 gnd a_n210_n87# 0.05fF
-C128 a_n336_376# clk 0.14fF
-C129 B3 a_100_489# 0.49fF
-C130 a_n388_220# a_n336_216# 0.04fF
-C131 S2 vdd 0.14fF
-C132 B2_in clk 0.05fF
-C133 G2 a_382_329# 0.10fF
-C134 a_n388_220# vdd 0.38fF
-C135 G0 a_475_439# 0.06fF
-C136 a_n106_216# vdd 0.14fF
-C137 A1 a_100_169# 0.52fF
-C138 gnd S3_inv 0.04fF
-C139 S2_comb clk 0.20fF
-C140 B1 a_134_170# 0.14fF
-C141 C1 vdd 3.52fF
-C142 P1 C2 0.10fF
-C143 gnd a_n388_380# 0.05fF
-C144 a_1130_216# vdd 0.14fF
-C145 A1_in clk 0.05fF
-C146 gnd a_n106_376# 0.05fF
-C147 a_382_9# vdd 0.19fF
-C148 C1 a_874_170# 0.14fF
-C149 A0 vdd 1.70fF
-C150 gnd C2 0.19fF
-C151 a_1078_220# a_1026_169# 0.04fF
-C152 a_20_60# vdd 0.26fF
-C153 P1 vdd 1.26fF
-C154 a_1026_169# clk 0.32fF
-C155 gnd S2_inv 0.04fF
-C156 a_550_599# vdd 1.34fF
-C157 a_419_439# a_475_439# 0.10fF
-C158 a_382_9# a_382_119# 0.10fF
-C159 a_n388_60# clk 0.23fF
-C160 a_n158_540# vdd 0.38fF
-C161 P1 a_874_170# 0.24fF
-C162 a_n388_380# a_n440_329# 0.04fF
-C163 gnd a_n336_216# 0.05fF
-C164 a_n388_60# a_n440_9# 0.04fF
-C165 a_n106_n40# vdd 0.14fF
-C166 a_n106_56# clk 0.14fF
-C167 gnd vdd 20.07fF
-C168 P3 C4_comb 0.10fF
-C169 a_874_490# vdd 0.22fF
-C170 gnd a_874_170# 0.10fF
-C171 G0 A0 0.10fF
-C172 a_n336_536# clk 0.14fF
-C173 P3 P2 0.24fF
-C174 G3 G1 0.21fF
-C175 G0 a_20_60# 0.02fF
-C176 B3_in clk 0.05fF
-C177 P1 G0 5.75fF
-C178 P2 C0 0.34fF
-C179 G1 P0 0.43fF
-C180 vdd a_1078_636# 0.38fF
-C181 gnd a_1026_585# 0.05fF
-C182 G3 A3 0.10fF
-C183 G0 a_550_599# 0.06fF
-C184 gnd a_n158_60# 0.05fF
-C185 a_382_439# vdd 0.77fF
-C186 G3 a_20_540# 0.02fF
-C187 a_n440_329# vdd 0.04fF
-C188 G0 gnd 0.56fF
-C189 gnd a_840_9# 0.05fF
-C190 B2 vdd 0.42fF
-C191 P3 a_840_489# 0.44fF
-C192 a_n388_540# gnd 0.05fF
-C193 a_n158_540# a_n106_536# 0.04fF
-C194 a_1078_636# a_1026_585# 0.04fF
-C195 gnd a_1026_9# 0.05fF
-C196 a_134_330# vdd 0.22fF
-C197 a_n106_536# gnd 0.05fF
-C198 a_n158_380# clk 0.23fF
-C199 gnd C4 0.05fF
-C200 a_382_279# vdd 0.77fF
-C201 P0 a_382_329# 0.17fF
-C202 a_n158_220# a_n106_216# 0.04fF
-C203 A1 vdd 1.70fF
-C204 a_20_220# vdd 0.26fF
-C205 gnd a_1026_489# 0.05fF
-C206 P2 C2 0.55fF
-C207 S1_comb vdd 0.44fF
-C208 a_n388_220# clk 0.23fF
-C209 gnd A2 0.30fF
-C210 a_840_169# C1 0.49fF
-C211 a_n106_216# clk 0.14fF
-C212 gnd a_20_380# 0.10fF
-C213 vdd C4_comb 0.56fF
-C214 P0 a_382_169# 0.17fF
-C215 a_1078_220# a_1130_216# 0.04fF
-C216 a_n210_9# vdd 0.04fF
-C217 P2 vdd 1.26fF
-C218 a_100_9# vdd 0.25fF
-C219 a_382_329# a_475_439# 0.19fF
-C220 a_1130_216# clk 0.14fF
-C221 gnd a_1026_329# 0.05fF
-C222 a_382_439# a_419_439# 0.26fF
-C223 a_419_599# vdd 0.79fF
-C224 a_1078_60# vdd 0.38fF
-C225 a_n440_489# vdd 0.04fF
-C226 P1 a_840_169# 0.44fF
-C227 A0 clk 0.10fF
-C228 gnd a_n158_220# 0.05fF
-C229 B3 vdd 0.42fF
-C230 a_n158_380# a_n210_329# 0.04fF
-C231 A2 B2 0.77fF
-C232 a_100_489# vdd 0.25fF
-C233 A0 B0 0.77fF
-C234 a_n158_60# a_n210_9# 0.04fF
-C235 gnd a_840_169# 0.05fF
-C236 B2 a_20_380# 0.16fF
-C237 A2 a_134_330# 0.24fF
-C238 a_840_489# vdd 0.25fF
-C239 G3 G2 0.21fF
-C240 B0 a_20_60# 0.16fF
-C241 A0 a_134_10# 0.24fF
-C242 gnd a_1078_220# 0.05fF
-C243 a_n158_540# clk 0.23fF
-C244 G1 P1 5.85fF
-C245 G2 P0 0.32fF
-C246 P3 C0 0.23fF
-C247 P2 G0 0.34fF
-C248 a_n106_n40# clk 0.14fF
-C249 a_1078_540# vdd 0.38fF
-C250 gnd clk 2.08fF
-C251 gnd a_n440_9# 0.05fF
-C252 a_475_599# a_550_599# 0.36fF
-C253 gnd B0 0.19fF
-C254 A2_in vdd 0.20fF
-C255 a_n388_540# a_n440_489# 0.04fF
-C256 G1 gnd 0.46fF
-C257 a_1078_60# a_1026_9# 0.04fF
-C258 gnd a_134_10# 0.10fF
-C259 a_1078_636# clk 0.23fF
-C260 gnd a_1130_56# 0.05fF
-C261 A3 gnd 0.21fF
-C262 a_n158_n36# a_n106_n40# 0.04fF
-C263 gnd a_n158_n36# 0.05fF
-C264 a_20_540# gnd 0.10fF
-C265 a_382_279# a_419_279# 0.26fF
-C266 a_1078_380# vdd 0.38fF
-C267 a_n440_329# clk 0.32fF
-C268 gnd a_134_490# 0.10fF
-C269 a_n388_220# a_n440_169# 0.04fF
-C270 P1 a_382_329# 0.17fF
-C271 gnd C3 0.19fF
-C272 a_n210_169# vdd 0.04fF
-C273 C3 a_874_490# 0.14fF
-C274 gnd a_1130_536# 0.05fF
-C275 a_100_169# vdd 0.25fF
-C276 gnd a_382_329# 0.22fF
-C277 S1 vdd 0.14fF
-C278 A1 clk 0.10fF
-C279 gnd a_n210_329# 0.05fF
-C280 a_n336_56# vdd 0.14fF
-C281 P1 a_382_169# 0.12fF
-C282 a_1078_540# a_1026_489# 0.04fF
-C283 gnd a_100_329# 0.05fF
-C284 B0_in vdd 0.20fF
-C285 P3 vdd 1.11fF
-C286 G1 A1 0.10fF
-C287 S1_comb clk 0.20fF
-C288 C0 vdd 0.74fF
-C289 G1 a_20_220# 0.02fF
-C290 gnd a_1130_376# 0.05fF
-C291 gnd a_382_169# 0.16fF
-C292 A3_in vdd 0.20fF
-C293 C4_comb clk 0.20fF
-C294 S0_inv vdd 0.07fF
-C295 gnd a_n440_169# 0.05fF
-C296 a_n210_n87# vdd 0.04fF
-C297 a_n210_9# clk 0.32fF
-C298 gnd B1 0.19fF
-C299 gnd a_134_170# 0.10fF
-C300 P0 a_382_489# 0.07fF
-C301 B2 a_100_329# 0.49fF
-C302 a_1078_60# clk 0.23fF
-C303 a_n440_489# clk 0.32fF
-C304 G3 P0 0.21fF
-C305 P2 G1 3.93fF
-C306 G2 P1 0.33fF
-C307 P3 G0 0.23fF
-C308 B0 a_100_9# 0.49fF
-C309 gnd S1_inv 0.04fF
-C310 a_100_329# a_134_330# 0.21fF
-C311 gnd a_1130_632# 0.05fF
-C312 P2 a_475_599# 0.06fF
-C313 G0 C0 0.54fF
-C314 a_100_9# a_134_10# 0.21fF
-C315 S3_inv vdd 0.07fF
-C316 C0 a_840_9# 0.49fF
-C317 P0 a_874_10# 0.24fF
-C318 a_840_329# a_874_330# 0.21fF
-C319 a_419_599# a_475_599# 0.10fF
-C320 a_n388_380# vdd 0.38fF
-C321 G2 gnd 0.37fF
-C322 a_1078_60# a_1130_56# 0.04fF
-C323 a_n106_376# vdd 0.14fF
-C324 a_1078_636# a_1130_632# 0.04fF
-C325 gnd S0_comb 0.15fF
-C326 a_1078_380# a_1026_329# 0.04fF
-C327 a_1078_540# clk 0.23fF
-C328 a_n158_540# a_n210_489# 0.04fF
-C329 A3 B3 0.77fF
-C330 P2 C3 0.10fF
-C331 C2 vdd 2.68fF
-C332 A3 a_100_489# 0.52fF
-C333 a_n210_489# gnd 0.05fF
-C334 B3 a_20_540# 0.16fF
-C335 B3 a_134_490# 0.14fF
-C336 A2_in clk 0.05fF
-C337 S2_inv vdd 0.07fF
-C338 a_100_489# a_134_490# 0.21fF
-C339 P2 a_382_329# 0.12fF
-C340 a_n336_216# vdd 0.14fF
-C341 a_n158_220# a_n210_169# 0.04fF
-C342 A1 B1 0.77fF
-C343 B1_in vdd 0.20fF
-C344 gnd S3_comb 0.15fF
-C345 a_840_489# C3 0.49fF
-C346 G2 B2 0.11fF
-C347 A1 a_134_170# 0.24fF
-C348 B1 a_20_220# 0.16fF
-C349 a_1078_380# clk 0.23fF
-C350 a_874_170# vdd 0.22fF
-C351 gnd a_n336_376# 0.05fF
-C352 a_382_119# vdd 0.77fF
-C353 a_n210_169# clk 0.32fF
-C354 vdd a_1026_585# 0.04fF
-C355 a_1078_540# a_1130_536# 0.04fF
-C356 a_n158_60# vdd 0.38fF
-C357 gnd a_874_330# 0.10fF
-C358 G0 vdd 0.38fF
-C359 gnd S2_comb 0.15fF
-C360 a_840_9# vdd 0.25fF
-C361 a_n388_540# vdd 0.38fF
-C362 a_1026_9# vdd 0.04fF
-C363 a_n336_56# clk 0.14fF
-C364 P0 C1 0.10fF
-C365 a_n106_536# vdd 0.14fF
-C366 C0_in vdd 0.20fF
-C367 B0_in clk 0.05fF
-C368 P0 a_382_9# 0.11fF
-C369 C4 vdd 0.14fF
-C370 P1 a_382_489# 0.08fF
-C371 A3_in clk 0.05fF
-C372 G2 P2 4.11fF
-C373 a_550_599# a_382_489# 0.19fF
-C374 G3 P1 0.21fF
-C375 P3 G1 0.23fF
-C376 gnd a_1026_169# 0.05fF
-C377 G2 a_419_599# 0.06fF
-C378 P1 P0 0.45fF
-C379 G1 C0 0.43fF
-C380 a_n210_n87# clk 0.32fF
-C381 gnd a_n388_60# 0.05fF
-C382 a_1026_489# vdd 0.04fF
-C383 gnd a_382_489# 0.27fF
-C384 a_382_599# a_419_599# 0.26fF
-C385 gnd a_n106_56# 0.05fF
-C386 a_419_439# vdd 0.79fF
-C387 G3 gnd 0.33fF
-C388 A2 vdd 1.70fF
-C389 P0 gnd 0.71fF
-C390 gnd a_874_10# 0.10fF
-C391 a_1078_380# a_1130_376# 0.04fF
-C392 a_20_380# vdd 0.26fF
-C393 P3 C3 0.55fF
-C394 a_n336_536# gnd 0.05fF
-C395 gnd S0 0.05fF
-C396 a_n158_n36# a_n210_n87# 0.04fF
-C397 a_n388_380# clk 0.23fF
-C398 a_1026_329# vdd 0.04fF
-C399 gnd C4_inv 0.04fF
-C400 a_n106_376# clk 0.14fF
-C401 a_419_279# vdd 0.79fF
-C402 C0 a_382_329# 0.82fF
-C403 P1 a_475_439# 0.06fF
-C404 a_n158_220# vdd 0.38fF
-C405 gnd S3 0.05fF
-C406 B1 a_100_169# 0.49fF
-C407 a_840_169# vdd 0.25fF
-C408 P2 a_874_330# 0.24fF
-C409 a_100_169# a_134_170# 0.21fF
-C410 a_1078_220# vdd 0.38fF
-C411 a_n336_216# clk 0.14fF
-C412 gnd a_n158_380# 0.05fF
-C413 a_840_169# a_874_170# 0.21fF
-C414 B1_in clk 0.05fF
-C415 vdd clk 7.85fF
-C416 a_n440_9# vdd 0.04fF
-C417 G0 a_419_279# 0.06fF
-C418 C0 a_382_169# 0.58fF
-C419 gnd a_840_329# 0.05fF
-C420 B0 vdd 0.42fF
-C421 G1 vdd 0.40fF
-C422 a_134_10# vdd 0.22fF
-C423 gnd S2 0.05fF
-C424 a_475_599# vdd 1.32fF
-C425 a_1130_56# vdd 0.14fF
-C426 P1 C1 0.55fF
-C427 gnd a_n388_220# 0.05fF
-C428 A3 vdd 1.70fF
-C429 clk a_1026_585# 0.32fF
-C430 a_n158_n36# vdd 0.38fF
-C431 a_n158_60# clk 0.23fF
-C432 gnd a_n106_216# 0.05fF
-C433 a_20_540# vdd 0.26fF
-C434 A2 a_20_380# 0.09fF
-C435 a_134_490# vdd 0.22fF
-C436 P2 a_382_489# 0.08fF
-C437 A0 a_20_60# 0.09fF
-C438 gnd C1 0.19fF
-C439 C3 vdd 1.62fF
-C440 a_n388_540# clk 0.23fF
-C441 P3 G2 1.96fF
-C442 G3 P2 0.22fF
-C443 a_1026_9# clk 0.32fF
-C444 G0 B0 0.11fF
-C445 gnd a_1130_216# 0.05fF
-C446 a_n106_536# clk 0.14fF
-C447 G1 G0 0.43fF
-C448 P2 P0 0.34fF
-C449 G2 C0 0.32fF
-C450 C0_in clk 0.05fF
-C451 a_1130_536# vdd 0.14fF
-C452 gnd a_382_9# 0.11fF
-C453 P1 a_550_599# 0.06fF
-C454 gnd A0 0.30fF
-C455 a_382_329# vdd 0.30fF
-C456 G3 B3 0.11fF
-C457 gnd a_20_60# 0.10fF
-C458 P1 gnd 0.62fF
+C0 G0 P0 7.44fF
+C1 P1 C0 0.45fF
+C2 C4 vdd 0.14fF
+C3 gnd a_n336_56# 0.05fF
+C4 P0 a_840_9# 0.44fF
+C5 P1 a_382_489# 0.08fF
+C6 a_840_329# C2 0.49fF
+C7 a_840_9# a_874_10# 0.21fF
+C8 a_550_599# a_382_489# 0.19fF
+C9 A3_in clk 0.05fF
+C10 a_n388_540# a_n336_536# 0.04fF
+C11 P3 gnd 0.42fF
+C12 C0 gnd 0.68fF
+C13 a_n210_n87# clk 0.32fF
+C14 a_1026_489# vdd 0.04fF
+C15 gnd a_382_489# 0.27fF
+C16 P3 a_874_490# 0.24fF
+C17 a_419_439# vdd 0.79fF
+C18 gnd S0_inv 0.04fF
+C19 A2 vdd 1.70fF
+C20 gnd a_n210_n87# 0.05fF
+C21 vdd a_1078_636# 0.38fF
+C22 B3 a_100_489# 0.49fF
+C23 a_20_380# vdd 0.26fF
+C24 a_n388_220# a_n336_216# 0.04fF
+C25 G2 a_382_329# 0.10fF
+C26 G0 a_475_439# 0.06fF
+C27 a_n388_380# clk 0.23fF
+C28 a_1026_329# vdd 0.04fF
+C29 A1 a_100_169# 0.52fF
+C30 a_n106_376# clk 0.14fF
+C31 a_1078_636# a_1026_585# 0.04fF
+C32 gnd S3_inv 0.04fF
+C33 a_419_279# vdd 0.79fF
+C34 B1 a_134_170# 0.14fF
+C35 P1 C2 0.10fF
+C36 gnd a_n388_380# 0.05fF
+C37 a_n158_220# vdd 0.38fF
+C38 gnd a_n106_376# 0.05fF
+C39 C1 a_874_170# 0.14fF
+C40 a_840_169# vdd 0.25fF
+C41 gnd C2 0.19fF
+C42 a_1078_220# vdd 0.38fF
+C43 a_1078_220# a_1026_169# 0.04fF
+C44 a_n336_216# clk 0.14fF
+C45 B1_in clk 0.05fF
+C46 gnd S2_inv 0.04fF
+C47 a_419_439# a_475_439# 0.10fF
+C48 a_n440_9# vdd 0.04fF
+C49 a_382_9# a_382_119# 0.10fF
+C50 a_n388_380# a_n440_329# 0.04fF
+C51 gnd a_n336_216# 0.05fF
+C52 P1 a_874_170# 0.24fF
+C53 B0 vdd 0.42fF
+C54 a_n388_60# a_n440_9# 0.04fF
+C55 G1 vdd 0.40fF
+C56 vdd C4_comb 0.56fF
+C57 a_134_10# vdd 0.22fF
+C58 a_475_599# vdd 1.32fF
+C59 a_1130_56# vdd 0.14fF
+C60 A3 vdd 1.70fF
+C61 G0 A0 0.10fF
+C62 gnd a_874_170# 0.10fF
+C63 P3 P2 0.24fF
+C64 G3 G1 0.21fF
+C65 a_n158_n36# vdd 0.38fF
+C66 a_n158_60# clk 0.23fF
+C67 a_20_540# vdd 0.26fF
+C68 G0 a_20_60# 0.02fF
+C69 P1 G0 5.75fF
+C70 G1 P0 0.43fF
+C71 P2 C0 0.34fF
+C72 a_134_490# vdd 0.22fF
+C73 P2 a_382_489# 0.08fF
+C74 G3 A3 0.10fF
+C75 G0 a_550_599# 0.06fF
+C76 C3 vdd 1.62fF
+C77 a_n388_540# clk 0.23fF
+C78 gnd a_n158_60# 0.05fF
+C79 G3 a_20_540# 0.02fF
+C80 a_1026_9# clk 0.32fF
+C81 a_n106_536# clk 0.14fF
+C82 G0 gnd 0.56fF
+C83 C0_in clk 0.05fF
+C84 a_1130_536# vdd 0.14fF
+C85 gnd a_840_9# 0.05fF
+C86 P3 a_840_489# 0.44fF
+C87 a_n388_540# gnd 0.05fF
+C88 a_n158_540# a_n106_536# 0.04fF
+C89 a_382_329# vdd 0.30fF
+C90 gnd a_1026_9# 0.05fF
+C91 a_n106_536# gnd 0.05fF
+C92 a_n210_329# vdd 0.04fF
+C93 gnd C4 0.05fF
+C94 a_100_329# vdd 0.25fF
+C95 a_1026_489# clk 0.32fF
+C96 P0 a_382_329# 0.17fF
+C97 a_n158_220# a_n106_216# 0.04fF
+C98 a_1130_376# vdd 0.14fF
+C99 A2 clk 0.10fF
+C100 a_1078_636# clk 0.23fF
+C101 gnd a_1026_489# 0.05fF
+C102 a_382_169# vdd 0.27fF
+C103 P2 C2 0.55fF
+C104 a_n440_169# vdd 0.04fF
+C105 gnd A2 0.30fF
+C106 gnd a_1078_636# 0.05fF
+C107 B1 vdd 0.42fF
+C108 a_840_169# C1 0.49fF
+C109 gnd a_20_380# 0.10fF
+C110 a_134_170# vdd 0.22fF
+C111 a_1026_329# clk 0.32fF
+C112 P0 a_382_169# 0.17fF
+C113 a_1078_220# a_1130_216# 0.04fF
+C114 S1_inv vdd 0.07fF
+C115 a_n158_220# clk 0.23fF
+C116 gnd a_1026_329# 0.05fF
+C117 a_382_329# a_475_439# 0.19fF
+C118 a_382_439# a_419_439# 0.26fF
+C119 A0_in vdd 0.20fF
+C120 P1 a_840_169# 0.44fF
+C121 G2 vdd 0.33fF
+C122 gnd a_n158_220# 0.05fF
+C123 a_1078_220# clk 0.23fF
+C124 a_382_599# vdd 0.77fF
+C125 A2 B2 0.77fF
+C126 a_n158_380# a_n210_329# 0.04fF
+C127 S0_comb vdd 0.44fF
+C128 A0 B0 0.77fF
+C129 a_n158_60# a_n210_9# 0.04fF
+C130 B2 a_20_380# 0.16fF
+C131 gnd a_840_169# 0.05fF
+C132 A2 a_134_330# 0.24fF
+C133 G3 G2 0.21fF
+C134 a_n440_9# clk 0.32fF
+C135 B0 a_20_60# 0.16fF
+C136 A0 a_134_10# 0.24fF
+C137 a_n210_489# vdd 0.04fF
+C138 gnd a_1078_220# 0.05fF
+C139 P2 G0 0.34fF
+C140 G1 P1 5.85fF
+C141 G2 P0 0.32fF
+C142 P3 C0 0.23fF
+C143 P3 a_382_489# 0.13fF
+C144 C4_comb clk 0.20fF
+C145 gnd a_n440_9# 0.05fF
+C146 C0 a_382_489# 0.97fF
+C147 a_475_599# a_550_599# 0.36fF
+C148 a_1130_56# clk 0.14fF
+C149 gnd B0 0.19fF
+C150 A3 clk 0.10fF
+C151 a_n388_540# a_n440_489# 0.04fF
+C152 G1 gnd 0.46fF
+C153 a_n158_n36# clk 0.23fF
+C154 a_1078_60# a_1026_9# 0.04fF
+C155 S3_comb vdd 0.44fF
+C156 gnd C4_comb 0.15fF
+C157 gnd a_134_10# 0.10fF
+C158 gnd a_1130_56# 0.05fF
+C159 A3 gnd 0.21fF
+C160 a_n158_n36# a_n106_n40# 0.04fF
+C161 a_n336_376# vdd 0.14fF
+C162 gnd a_n158_n36# 0.05fF
+C163 a_20_540# gnd 0.10fF
+C164 B2_in vdd 0.20fF
+C165 a_382_279# a_419_279# 0.26fF
+C166 gnd a_134_490# 0.10fF
+C167 a_1130_536# clk 0.14fF
+C168 a_n388_220# a_n440_169# 0.04fF
+C169 P1 a_382_329# 0.17fF
+C170 gnd C3 0.19fF
+C171 a_874_330# vdd 0.22fF
+C172 S2_comb vdd 0.44fF
+C173 a_1078_636# a_1130_632# 0.04fF
+C174 gnd a_1130_536# 0.05fF
+C175 C3 a_874_490# 0.14fF
+C176 a_n210_329# clk 0.32fF
+C177 gnd a_382_329# 0.22fF
+C178 A1_in vdd 0.20fF
+C179 gnd a_n210_329# 0.05fF
+C180 a_1130_376# clk 0.14fF
+C181 gnd a_100_329# 0.05fF
+C182 P1 a_382_169# 0.12fF
+C183 a_1078_540# a_1026_489# 0.04fF
+C184 G1 A1 0.10fF
+C185 a_1026_169# vdd 0.04fF
+C186 a_n440_169# clk 0.32fF
+C187 gnd a_1130_376# 0.05fF
+C188 G1 a_20_220# 0.02fF
+C189 a_n388_60# vdd 0.38fF
+C190 gnd a_382_169# 0.16fF
+C191 a_n106_56# vdd 0.14fF
+C192 G3 vdd 0.25fF
+C193 gnd a_n440_169# 0.05fF
+C194 P0 vdd 1.01fF
+C195 gnd B1 0.19fF
+C196 a_874_10# vdd 0.22fF
+C197 vdd a_1026_585# 0.04fF
+C198 a_n336_536# vdd 0.14fF
+C199 gnd a_134_170# 0.10fF
+C200 S0 vdd 0.14fF
+C201 A0_in clk 0.05fF
+C202 B3_in vdd 0.20fF
+C203 B2 a_100_329# 0.49fF
+C204 P3 G0 0.23fF
+C205 G3 P0 0.21fF
+C206 G2 P1 0.33fF
+C207 P2 G1 3.93fF
+C208 B0 a_100_9# 0.49fF
+C209 gnd S1_inv 0.04fF
+C210 a_100_329# a_134_330# 0.21fF
+C211 P2 a_475_599# 0.06fF
+C212 G0 C0 0.54fF
+C213 a_100_9# a_134_10# 0.21fF
+C214 C4_inv vdd 0.07fF
+C215 a_840_329# a_874_330# 0.21fF
+C216 P0 a_874_10# 0.24fF
+C217 C0 a_840_9# 0.49fF
+C218 a_419_599# a_475_599# 0.10fF
+C219 S0_comb clk 0.20fF
+C220 G2 gnd 0.37fF
+C221 a_1078_60# a_1130_56# 0.04fF
+C222 a_n210_489# clk 0.32fF
+C223 S3 vdd 0.14fF
+C224 gnd S0_comb 0.15fF
+C225 a_1078_380# a_1026_329# 0.04fF
+C226 A3 B3 0.77fF
+C227 a_n158_540# a_n210_489# 0.04fF
+C228 P2 C3 0.10fF
+C229 a_475_439# vdd 1.32fF
+C230 A3 a_100_489# 0.52fF
+C231 a_n210_489# gnd 0.05fF
+C232 B3 a_20_540# 0.16fF
+C233 a_n158_380# vdd 0.38fF
+C234 B3 a_134_490# 0.14fF
+C235 S3_comb clk 0.20fF
+C236 P2 a_382_329# 0.12fF
+C237 a_100_489# a_134_490# 0.21fF
+C238 a_840_329# vdd 0.25fF
+C239 a_n158_220# a_n210_169# 0.04fF
+C240 a_n336_376# clk 0.14fF
+C241 A1 B1 0.77fF
+C242 a_840_489# C3 0.49fF
+C243 G2 B2 0.11fF
+C244 gnd S3_comb 0.15fF
+C245 S2 vdd 0.14fF
+C246 A1 a_134_170# 0.24fF
+C247 B1 a_20_220# 0.16fF
+C248 B2_in clk 0.05fF
+C249 a_n388_220# vdd 0.38fF
+C250 gnd a_n336_376# 0.05fF
+C251 a_n106_216# vdd 0.14fF
+C252 S2_comb clk 0.20fF
+C253 a_1078_540# a_1130_536# 0.04fF
+C254 C1 vdd 3.52fF
+C255 gnd a_874_330# 0.10fF
+C256 a_1130_216# vdd 0.14fF
+C257 A1_in clk 0.05fF
+C258 gnd S2_comb 0.15fF
+C259 a_382_9# vdd 0.19fF
+C260 A0 vdd 1.70fF
+C261 P0 C1 0.10fF
+C262 a_20_60# vdd 0.26fF
+C263 P1 vdd 1.26fF
+C264 vdd clk 7.85fF
+C265 a_1026_169# clk 0.32fF
+C266 a_550_599# vdd 1.34fF
+C267 P0 a_382_9# 0.11fF
+C268 a_n388_60# clk 0.23fF
+C269 a_n158_540# vdd 0.38fF
+C270 a_n106_n40# vdd 0.14fF
+C271 G2 P2 4.11fF
+C272 P3 G1 0.23fF
+C273 G3 P1 0.21fF
+C274 a_n106_56# clk 0.14fF
+C275 gnd vdd 20.07fF
+C276 gnd a_1026_169# 0.05fF
+C277 P3 C4_comb 0.10fF
+C278 P1 P0 0.45fF
+C279 G1 C0 0.43fF
+C280 G2 a_419_599# 0.06fF
+C281 gnd a_n388_60# 0.05fF
+C282 a_382_599# a_419_599# 0.26fF
+C283 clk a_1026_585# 0.32fF
+C284 a_874_490# vdd 0.22fF
+C285 a_n336_536# clk 0.14fF
+C286 gnd a_n106_56# 0.05fF
+C287 G3 gnd 0.33fF
+C288 B3_in clk 0.05fF
+C289 P0 gnd 0.71fF
+C290 gnd a_874_10# 0.10fF
+C291 a_1078_380# a_1130_376# 0.04fF
+C292 gnd a_1026_585# 0.05fF
+C293 a_n336_536# gnd 0.05fF
+C294 P3 C3 0.55fF
+C295 a_382_439# vdd 0.77fF
+C296 gnd S0 0.05fF
+C297 a_n158_n36# a_n210_n87# 0.04fF
+C298 a_n440_329# vdd 0.04fF
+C299 B2 vdd 0.42fF
+C300 gnd C4_inv 0.04fF
+C301 a_134_330# vdd 0.22fF
+C302 C0 a_382_329# 0.82fF
+C303 P1 a_475_439# 0.06fF
+C304 a_n158_380# clk 0.23fF
+C305 gnd S3 0.05fF
+C306 a_382_279# vdd 0.77fF
+C307 B1 a_100_169# 0.49fF
+C308 P2 a_874_330# 0.24fF
+C309 A1 vdd 1.70fF
+C310 a_100_169# a_134_170# 0.21fF
+C311 gnd a_n158_380# 0.05fF
+C312 a_20_220# vdd 0.26fF
+C313 a_840_169# a_874_170# 0.21fF
+C314 C0 a_382_169# 0.58fF
+C315 G0 a_419_279# 0.06fF
+C316 gnd a_840_329# 0.05fF
+C317 S1_comb vdd 0.44fF
+C318 a_n388_220# clk 0.23fF
+C319 a_n106_216# clk 0.14fF
+C320 gnd S2 0.05fF
+C321 gnd a_n388_220# 0.05fF
+C322 P1 C1 0.55fF
+C323 a_n210_9# vdd 0.04fF
+C324 P2 vdd 1.26fF
+C325 gnd a_n106_216# 0.05fF
+C326 vdd a_1130_632# 0.14fF
+C327 a_100_9# vdd 0.25fF
+C328 a_1130_216# clk 0.14fF
+C329 a_419_599# vdd 0.79fF
+C330 A2 a_20_380# 0.09fF
+C331 a_1078_60# vdd 0.38fF
+C332 A0 a_20_60# 0.09fF
+C333 a_n440_489# vdd 0.04fF
+C334 gnd C1 0.19fF
+C335 P3 G2 1.96fF
+C336 G3 P2 0.22fF
+C337 A0 clk 0.10fF
+C338 B3 vdd 0.42fF
+C339 G0 B0 0.11fF
+C340 gnd a_1130_216# 0.05fF
+C341 G2 C0 0.32fF
+C342 G1 G0 0.43fF
+C343 P2 P0 0.34fF
+C344 a_100_489# vdd 0.25fF
+C345 gnd a_382_9# 0.11fF
+C346 P1 a_550_599# 0.06fF
+C347 a_840_489# vdd 0.25fF
+C348 gnd A0 0.30fF
+C349 G3 B3 0.11fF
+C350 a_n158_540# clk 0.23fF
+C351 gnd a_20_60# 0.10fF
+C352 P1 gnd 0.62fF
+C353 a_n106_n40# clk 0.14fF
+C354 a_1078_540# vdd 0.38fF
+C355 gnd clk 2.08fF
+C356 a_n158_540# gnd 0.05fF
+C357 A2_in vdd 0.20fF
+C358 gnd a_n106_n40# 0.05fF
+C359 G0 a_382_329# 0.10fF
+C360 gnd a_874_490# 0.10fF
+C361 G1 a_419_439# 0.06fF
+C362 a_1078_380# vdd 0.38fF
+C363 a_n440_329# clk 0.32fF
+C364 P2 a_840_329# 0.44fF
+C365 gnd a_n440_329# 0.05fF
+C366 a_n210_169# vdd 0.04fF
+C367 gnd B2 0.19fF
+C368 a_100_169# vdd 0.25fF
+C369 G0 a_382_169# 0.10fF
+C370 gnd a_134_330# 0.10fF
+C371 S1 vdd 0.14fF
+C372 A1 clk 0.10fF
+C373 a_n336_56# vdd 0.14fF
+C374 a_n388_380# a_n336_376# 0.04fF
+C375 B0_in vdd 0.20fF
+C376 a_n388_60# a_n336_56# 0.04fF
+C377 P3 vdd 1.11fF
+C378 gnd A1 0.30fF
+C379 S1_comb clk 0.20fF
+C380 C0 vdd 0.74fF
+C381 gnd a_20_220# 0.10fF
+C382 vdd a_382_489# 0.38fF
+C383 A3_in vdd 0.20fF
+C384 A2 a_100_329# 0.52fF
+C385 S0_inv vdd 0.07fF
+C386 G3 P3 2.21fF
+C387 A0 a_100_9# 0.52fF
+C388 gnd S1_comb 0.15fF
+C389 B2 a_134_330# 0.14fF
+C390 P2 P1 0.35fF
+C391 a_n210_n87# vdd 0.04fF
+C392 G2 G0 0.32fF
+C393 P3 P0 0.23fF
+C394 G3 C0 0.21fF
+C395 a_n210_9# clk 0.32fF
+C396 B0 a_134_10# 0.14fF
+C397 G1 a_475_599# 0.06fF
+C398 P0 C0 8.88fF
+C399 P2 a_550_599# 0.06fF
+C400 a_1130_632# clk 0.14fF
+C401 C0 a_874_10# 0.14fF
+C402 P0 a_382_489# 0.07fF
+C403 C2 a_874_330# 0.14fF
+C404 a_1078_60# clk 0.23fF
+C405 gnd a_n210_9# 0.05fF
+C406 a_n440_489# clk 0.32fF
+C407 P2 gnd 0.52fF
+C408 gnd a_1130_632# 0.05fF
+C409 gnd a_100_9# 0.05fF
+C410 S3_inv vdd 0.07fF
+C411 gnd a_1078_60# 0.05fF
+C412 A3 a_20_540# 0.09fF
+C413 a_n440_489# gnd 0.05fF
+C414 a_n388_380# vdd 0.38fF
+C415 B3 gnd 0.19fF
+C416 A3 a_134_490# 0.24fF
+C417 a_n106_376# vdd 0.14fF
+C418 a_382_169# a_419_279# 0.10fF
+C419 gnd a_100_489# 0.05fF
+C420 a_1078_540# clk 0.23fF
+C421 gnd a_840_489# 0.05fF
+C422 G1 a_382_329# 0.10fF
+C423 C2 vdd 2.68fF
+C424 G2 A2 0.10fF
+C425 A1 a_20_220# 0.09fF
+C426 A2_in clk 0.05fF
+C427 a_840_489# a_874_490# 0.21fF
+C428 G2 a_20_380# 0.02fF
+C429 gnd a_1078_540# 0.05fF
+C430 S2_inv vdd 0.07fF
+C431 a_n336_216# vdd 0.14fF
+C432 B1_in vdd 0.20fF
+C433 a_1078_380# clk 0.23fF
+C434 G1 a_382_169# 0.10fF
+C435 a_874_170# vdd 0.22fF
+C436 G1 B1 0.11fF
+C437 gnd a_1078_380# 0.05fF
+C438 a_382_119# vdd 0.77fF
+C439 a_n210_169# clk 0.32fF
+C440 a_n158_60# vdd 0.38fF
+C441 C0 C1 0.10fF
+C442 G0 vdd 0.38fF
+C443 gnd a_n210_169# 0.05fF
+C444 a_n158_380# a_n106_376# 0.04fF
+C445 a_840_9# vdd 0.25fF
+C446 a_n158_60# a_n106_56# 0.04fF
+C447 a_n388_540# vdd 0.38fF
+C448 gnd a_100_169# 0.05fF
+C449 C0 a_382_9# 0.41fF
+C450 a_1026_9# vdd 0.04fF
+C451 a_n336_56# clk 0.14fF
+C452 a_n106_536# vdd 0.14fF
+C453 G2 G1 0.32fF
+C454 P3 P1 0.23fF
+C455 C0_in vdd 0.20fF
+C456 G3 G0 0.21fF
+C457 B0_in clk 0.05fF
+C458 gnd S1 0.05fF
 C459 a_n210_n87# Gnd 0.99fF
 C460 C0_in Gnd 0.32fF
 C461 a_n106_n40# Gnd 0.85fF

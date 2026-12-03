@@ -66,12 +66,10 @@ Vc0 C0_in 0 DC 0
 
 .control
 run
-let tpd_cla0_worst  = max(tpd_cla0_hl, tpd_cla0_lh)
-let tpd_cla1_worst  = max(tpd_cla1_hl, tpd_cla1_lh)
-let tpd_mode1_worst = max(tpd_cla0_worst, tpd_cla1_worst)
-let tpath_max_m1    = max(max(tpath_cla0_hl, tpath_cla0_lh), max(tpath_cla1_hl, tpath_cla1_lh))
-let tmin_mode1      = tpath_max_m1 + 60p
-let fmax_mode1_mhz  = 1e-6 / tmin_mode1
-print tpd_cla0_worst tpd_cla1_worst tpd_mode1_worst tpath_max_m1 tmin_mode1 fmax_mode1_mhz cin1_max_noise
+set color0=white
+set color1=black
+set xbrushwidth=2
+plot v(clk) v(b0)+2.2 v(s3_comb)+4.4 v(c4_comb)+6.6 v(cin_1)+8.8 v(s7_comb)+11.0 \
+     xlabel 'time' ylabel 'Voltage (V, stacked)'
 .endc
 .end

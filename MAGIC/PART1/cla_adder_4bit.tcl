@@ -1193,7 +1193,7 @@ box -550 -200 1350 750
 select area labels
 catch {
     setlabel font FreeSans
-    setlabel size 28lambda
+    setlabel size 20lambda
 }
 select clear
 

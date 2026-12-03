@@ -1,281 +1,0 @@
-
-Note: No compatibility mode selected!
-
-
-Circuit: * ==============================================================================
-
-Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
-
-Using SPARSE 1.3 as Direct Linear Solver
-
-Initial Transient Solution
---------------------------
-
-Node                                   Voltage
-----                                   -------
-a1                                     1.77283
-c4_inv                             2.36349e-06
-c4                                      1.5708
-clk                                          0
-vdd                                        1.8
-s7                                   0.0389109
-s0_inv                             1.32954e-08
-s0                                     1.77249
-p3                                 1.02614e-06
-c3                                         1.8
-p7                                  4.6681e-08
-a3                                     1.55491
-p1                                 1.09855e-06
-cin_1                                      1.8
-p2                                 1.02851e-06
-c5                                         1.8
-s6_comb                                    1.8
-g4                                         1.8
-b0                                     1.59678
-s7_comb                                    1.8
-a2                                     1.55641
-a6_in                                      1.8
-b1                                     1.59678
-b6                                     1.72055
-c2                                         1.8
-a7_in                                      1.8
-c0                                     1.59678
-p6                                 6.19884e-08
-b7                                     1.74092
-g0                                         1.8
-b2                                     1.59899
-b6_in                                        0
-c0_in                                        0
-g5                                         1.8
-s0_comb                                    1.8
-a6                                     1.77249
-g6                                         1.8
-s1_comb                                    1.8
-g1                                         1.8
-b3                                     1.59899
-b7_in                                        0
-a7                                     1.77249
-p4                                 1.16302e-06
-p5                                  0.00461385
-s1_inv                             1.19664e-06
-s1                                     1.59678
-c6                                         1.8
-s5_comb                                    1.8
-s6_inv                             3.40631e-06
-s6                                     1.55642
-s2_inv                             1.19664e-06
-s2                                     1.59678
-a0                                     1.72441
-s7_inv                                     1.8
-c7                                         1.8
-s5                                     1.77249
-p0                                 2.02802e-06
-a3_in                                      1.8
-c8_comb                                    1.8
-b5_in                                        0
-a2_in                                      1.8
-s2_comb                                    1.8
-a4                                     1.51109
-b4                                     1.59678
-c1                                         1.8
-g2                                         1.8
-a0_in                                      1.8
-s3                                     1.59678
-a5_in                                      1.8
-b4_in                                        0
-b5                                     1.23967
-c8_inv                             2.42393e-06
-c8                                     1.56958
-s4_comb                                    1.8
-a5                                     1.59678
-s5_inv                             1.32954e-08
-s4_inv                             3.22843e-08
-s4                                     1.73379
-a1_in                                      1.8
-b0_in                                        0
-a4_in                                      1.8
-s3_inv                             1.91791e-06
-b3_in                                        0
-b2_in                                        0
-g7                                         1.8
-s3_comb                                    1.8
-g3                                         1.8
-b1_in                                        0
-vc0#branch                                   0
-vb7#branch                                   0
-vb6#branch                                   0
-vb5#branch                                   0
-vb4#branch                                   0
-vb3#branch                                   0
-vb2#branch                                   0
-vb1#branch                                   0
-vb0#branch                                   0
-va7#branch                                   0
-va6#branch                                   0
-va5#branch                                   0
-va4#branch                                   0
-va3#branch                                   0
-va2#branch                                   0
-va1#branch                                   0
-va0#branch                                   0
-vclk#branch                                  0
-vvdd#branch                        -0.00170245
-
- Reference value :  3.76400e-10 Reference value :  8.62500e-10 Reference value :  1.34750e-09 Reference value :  1.95250e-09 Reference value :  2.44449e-09 Reference value :  3.03949e-09 Reference value :  3.61250e-09 Reference value :  4.12250e-09 Reference value :  4.66750e-09 Reference value :  5.19449e-09 Reference value :  5.79449e-09 Reference value :  6.49449e-09 Reference value :  6.91250e-09 Reference value :  7.40750e-09 Reference value :  8.03449e-09 Reference value :  8.66449e-09 Reference value :  9.37449e-09 Reference value :  9.82750e-09 Reference value :  1.03025e-08 Reference value :  1.08775e-08 Reference value :  1.14045e-08 Reference value :  1.20645e-08 Reference value :  1.25875e-08 Reference value :  1.30575e-08 Reference value :  1.35375e-08
-No. of Data Rows : 2892
-
-  Measurements for Transient Analysis
-
-tpd_base_c0_s7_hl   =  1.070085e-09 targ=  4.822052e-09 trig=  3.751967e-09
-tpd_base_c0_s7_lh   =  1.057721e-09 targ=  1.085504e-08 trig=  9.797322e-09
-tpd_base_worst      =  1.07009e-09
-tpath_base_hl       =  1.312052e-09 targ=  4.822052e-09 trig=  3.510000e-09
-tpath_base_lh       =  1.345044e-09 targ=  1.085504e-08 trig=  9.510000e-09
-tmin_base           =  1.40504e-09
-fmax_base_mhz       =  7.11722e+02
-
-Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
-
-Using SPARSE 1.3 as Direct Linear Solver
-
-Initial Transient Solution
---------------------------
-
-Node                                   Voltage
-----                                   -------
-a1                                     1.77283
-c4_inv                             2.36349e-06
-c4                                      1.5708
-clk                                          0
-vdd                                        1.8
-s7                                   0.0389109
-s0_inv                             1.32954e-08
-s0                                     1.77249
-p3                                 1.02614e-06
-c3                                         1.8
-p7                                  4.6681e-08
-a3                                     1.55491
-p1                                 1.09855e-06
-cin_1                                      1.8
-p2                                 1.02851e-06
-c5                                         1.8
-s6_comb                                    1.8
-g4                                         1.8
-b0                                     1.59678
-s7_comb                                    1.8
-a2                                     1.55641
-a6_in                                      1.8
-b1                                     1.59678
-b6                                     1.72055
-c2                                         1.8
-a7_in                                      1.8
-c0                                     1.59678
-p6                                 6.19884e-08
-b7                                     1.74092
-g0                                         1.8
-b2                                     1.59899
-b6_in                                        0
-c0_in                                        0
-g5                                         1.8
-s0_comb                                    1.8
-a6                                     1.77249
-g6                                         1.8
-s1_comb                                    1.8
-g1                                         1.8
-b3                                     1.59899
-b7_in                                        0
-a7                                     1.77249
-p4                                 1.16302e-06
-p5                                  0.00461385
-s1_inv                             1.19664e-06
-s1                                     1.59678
-c6                                         1.8
-s5_comb                                    1.8
-s6_inv                             3.40631e-06
-s6                                     1.55642
-s2_inv                             1.19664e-06
-s2                                     1.59678
-a0                                     1.72441
-s7_inv                                     1.8
-c7                                         1.8
-s5                                     1.77249
-p0                                 2.02802e-06
-a3_in                                      1.8
-c8_comb                                    1.8
-b5_in                                        0
-a2_in                                      1.8
-s2_comb                                    1.8
-a4                                     1.51109
-b4                                     1.59678
-c1                                         1.8
-g2                                         1.8
-a0_in                                      1.8
-s3                                     1.59678
-a5_in                                      1.8
-b4_in                                        0
-b5                                     1.23967
-c8_inv                             2.42393e-06
-c8                                     1.56958
-s4_comb                                    1.8
-a5                                     1.59678
-s5_inv                             1.32954e-08
-s4_inv                             3.22843e-08
-s4                                     1.73379
-a1_in                                      1.8
-b0_in                                        0
-a4_in                                      1.8
-s3_inv                             1.91791e-06
-b3_in                                        0
-b2_in                                        0
-g7                                         1.8
-s3_comb                                    1.8
-g3                                         1.8
-b1_in                                        0
-vc0#branch                                   0
-vb7#branch                                   0
-vb6#branch                                   0
-vb5#branch                                   0
-vb4#branch                                   0
-vb3#branch                                   0
-vb2#branch                                   0
-vb1#branch                                   0
-vb0#branch                                   0
-va7#branch                                   0
-va6#branch                                   0
-va5#branch                                   0
-va4#branch                                   0
-va3#branch                                   0
-va2#branch                                   0
-va1#branch                                   0
-va0#branch                                   0
-vclk#branch                                  0
-vvdd#branch                        -0.00170245
-
- Reference value :  0.00000e+00 Reference value :  5.52500e-10 Reference value :  1.01750e-09 Reference value :  1.54250e-09 Reference value :  2.04449e-09 Reference value :  2.57449e-09 Reference value :  3.19949e-09 Reference value :  3.68750e-09 Reference value :  4.19250e-09 Reference value :  4.72250e-09 Reference value :  5.22449e-09 Reference value :  5.78449e-09 Reference value :  6.41949e-09 Reference value :  6.83750e-09 Reference value :  7.28750e-09 Reference value :  7.93750e-09 Reference value :  8.46949e-09 Reference value :  9.09449e-09 Reference value :  9.61250e-09 Reference value :  1.00375e-08 Reference value :  1.05275e-08 Reference value :  1.10247e-08 Reference value :  1.15945e-08 Reference value :  1.22545e-08 Reference value :  1.26725e-08 Reference value :  1.30975e-08 Reference value :  1.35575e-08
-No. of Data Rows : 2892
-
-  Measurements for Transient Analysis
-
-tpd_base_c0_s7_hl   =  1.070085e-09 targ=  4.822052e-09 trig=  3.751967e-09
-tpd_base_c0_s7_lh   =  1.057721e-09 targ=  1.085504e-08 trig=  9.797322e-09
-tpd_base_worst      =   failed
-tpath_base_hl       =  1.312052e-09 targ=  4.822052e-09 trig=  3.510000e-09
-tpath_base_lh       =  1.345044e-09 targ=  1.085504e-08 trig=  9.510000e-09
-tmin_base           =   failed
-fmax_base_mhz       =   failed
-
-
-Total analysis time (seconds) = 8.07197
-
-Total elapsed time (seconds) = 8.093 
-
-Total DRAM available = 30999.016 MB.
-DRAM currently available = 13567.578 MB.
-Maximum ngspice program size =   90.785 MB.
-Current ngspice program size =   25.867 MB.
-
-Shared ngspice pages =   11.332 MB.
-Text (code) pages =    6.406 MB.
-Stack = 0 bytes.
-Library pages =   70.578 MB.
-
